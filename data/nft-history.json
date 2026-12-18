@@ -496180,5 +496180,4571 @@
         "supply": 0
       }
     }
+  },
+  {
+    "date": "2026-12-18",
+    "fetchedAt": "2026-12-18T02:54:28.172Z",
+    "items": {
+      "Ripped Salt Bag": {
+        "collection": "collectibles",
+        "floor": 0.05,
+        "lastSalePrice": 0.078,
+        "supply": 30058
+      },
+      "Farmer Bear": {
+        "collection": "collectibles",
+        "floor": 0.06,
+        "lastSalePrice": 0.0022,
+        "supply": 64033
+      },
+      "Brilliant Bear": {
+        "collection": "collectibles",
+        "floor": 0.0799,
+        "lastSalePrice": 0.07,
+        "supply": 57784
+      },
+      "Badass Bear": {
+        "collection": "collectibles",
+        "floor": 0.094,
+        "lastSalePrice": 0.0022,
+        "supply": 38729
+      },
+      "Stone Beetle": {
+        "collection": "collectibles",
+        "floor": 0.1,
+        "lastSalePrice": 0.1,
+        "supply": 0
+      },
+      "Salt Lamp": {
+        "collection": "collectibles",
+        "floor": 0.1,
+        "lastSalePrice": 0.1,
+        "supply": 20511
+      },
+      "Construction Bear": {
+        "collection": "collectibles",
+        "floor": 0.11,
+        "lastSalePrice": 0.0022,
+        "supply": 55001
+      },
+      "Fish Kite": {
+        "collection": "collectibles",
+        "floor": 0.11,
+        "lastSalePrice": 0.16,
+        "supply": 10445
+      },
+      "Diving Helmet": {
+        "collection": "collectibles",
+        "floor": 0.1199,
+        "lastSalePrice": 0.147,
+        "supply": 7318
+      },
+      "Pet Kennel": {
+        "collection": "collectibles",
+        "floor": 0.12,
+        "lastSalePrice": 0.0502,
+        "supply": 12078
+      },
+      "Lunalist": {
+        "collection": "collectibles",
+        "floor": 0.12,
+        "lastSalePrice": 0.1198,
+        "supply": 20150
+      },
+      "Chef Bear": {
+        "collection": "collectibles",
+        "floor": 0.12,
+        "lastSalePrice": 0.14,
+        "supply": 26675
+      },
+      "Long Rug": {
+        "collection": "collectibles",
+        "floor": 0.13,
+        "lastSalePrice": 0.1499,
+        "supply": 10860
+      },
+      "Venus Bumpkin Trap": {
+        "collection": "collectibles",
+        "floor": 0.134,
+        "lastSalePrice": 0.0056,
+        "supply": 22640
+      },
+      "Crabs and Fish Rug": {
+        "collection": "collectibles",
+        "floor": 0.1398,
+        "lastSalePrice": 0.05,
+        "supply": 11950
+      },
+      "Black Hole Flower": {
+        "collection": "collectibles",
+        "floor": 0.14,
+        "lastSalePrice": 0.0111,
+        "supply": 25047
+      },
+      "Garbage Bin": {
+        "collection": "collectibles",
+        "floor": 0.15,
+        "lastSalePrice": 0.15,
+        "supply": 8542
+      },
+      "Floor Mirror": {
+        "collection": "collectibles",
+        "floor": 0.1599,
+        "lastSalePrice": 0.02,
+        "supply": 8913
+      },
+      "Pet Toys": {
+        "collection": "collectibles",
+        "floor": 0.167,
+        "lastSalePrice": 0.1689,
+        "supply": 8039
+      },
+      "Squeaky Chicken": {
+        "collection": "collectibles",
+        "floor": 0.169,
+        "lastSalePrice": 0.15,
+        "supply": 11301
+      },
+      "World Map Rug": {
+        "collection": "collectibles",
+        "floor": 0.17,
+        "lastSalePrice": 0.0115,
+        "supply": 16272
+      },
+      "Summer Duckling": {
+        "collection": "collectibles",
+        "floor": 0.174,
+        "lastSalePrice": 0.1889,
+        "supply": 22140
+      },
+      "Balloon Rug": {
+        "collection": "collectibles",
+        "floor": 0.1899,
+        "lastSalePrice": 0.2,
+        "supply": 6361
+      },
+      "Autumn Duckling": {
+        "collection": "collectibles",
+        "floor": 0.199,
+        "lastSalePrice": 0.18,
+        "supply": 22141
+      },
+      "Classy Bear": {
+        "collection": "collectibles",
+        "floor": 0.2,
+        "lastSalePrice": 0.2,
+        "supply": 10677
+      },
+      "Mama Duck": {
+        "collection": "collectibles",
+        "floor": 0.2,
+        "lastSalePrice": 0.21,
+        "supply": 19625
+      },
+      "Morty": {
+        "collection": "collectibles",
+        "floor": 0.2,
+        "lastSalePrice": 0.22,
+        "supply": 14763
+      },
+      "Fish Bowl": {
+        "collection": "collectibles",
+        "floor": 0.2,
+        "lastSalePrice": 0.2498,
+        "supply": 4187
+      },
+      "Christmas Stocking": {
+        "collection": "collectibles",
+        "floor": 0.23,
+        "lastSalePrice": 0.2,
+        "supply": 9497
+      },
+      "Bumpkin Nutcracker": {
+        "collection": "collectibles",
+        "floor": 0.285,
+        "lastSalePrice": 0.2897,
+        "supply": 14387
+      },
+      "Pet Playground": {
+        "collection": "collectibles",
+        "floor": 0.29,
+        "lastSalePrice": 0.2899,
+        "supply": 3626
+      },
+      "Silver Squire": {
+        "collection": "collectibles",
+        "floor": 0.29,
+        "lastSalePrice": 0.3,
+        "supply": 6665
+      },
+      "Winter Duckling": {
+        "collection": "collectibles",
+        "floor": 0.299,
+        "lastSalePrice": 0.3,
+        "supply": 22140
+      },
+      "Pirate Bear": {
+        "collection": "collectibles",
+        "floor": 0.3,
+        "lastSalePrice": 0.5899,
+        "supply": 14925
+      },
+      "Baby Panda": {
+        "collection": "collectibles",
+        "floor": 0.3299,
+        "lastSalePrice": 0.3,
+        "supply": 12997
+      },
+      "Wheat Whiskers": {
+        "collection": "collectibles",
+        "floor": 0.34,
+        "lastSalePrice": 0.3,
+        "supply": 12953
+      },
+      "Snail King": {
+        "collection": "collectibles",
+        "floor": 0.37,
+        "lastSalePrice": 0.35,
+        "supply": 4263
+      },
+      "Dawn Umbrella Seat": {
+        "collection": "collectibles",
+        "floor": 0.398,
+        "lastSalePrice": 0.225,
+        "supply": 4554
+      },
+      "Spring Duckling": {
+        "collection": "collectibles",
+        "floor": 0.3999,
+        "lastSalePrice": 0.1334,
+        "supply": 6969
+      },
+      "Candles": {
+        "collection": "collectibles",
+        "floor": 0.4,
+        "lastSalePrice": 0.4,
+        "supply": 4465
+      },
+      "Cozy Fireplace": {
+        "collection": "collectibles",
+        "floor": 0.4189,
+        "lastSalePrice": 0.4188,
+        "supply": 8037
+      },
+      "Chamomile": {
+        "collection": "collectibles",
+        "floor": 0.4451,
+        "lastSalePrice": 0.4387,
+        "supply": 11596
+      },
+      "Dark Eyed Kissing Fish": {
+        "collection": "collectibles",
+        "floor": 0.4475,
+        "lastSalePrice": 0.447,
+        "supply": 2428
+      },
+      "Wheelbarrow": {
+        "collection": "collectibles",
+        "floor": 0.45,
+        "lastSalePrice": 0.44,
+        "supply": 3434
+      },
+      "Fish Drying Rack": {
+        "collection": "collectibles",
+        "floor": 0.457,
+        "lastSalePrice": 0.4578,
+        "supply": 3792
+      },
+      "Mini Floating Island": {
+        "collection": "collectibles",
+        "floor": 0.52,
+        "lastSalePrice": 0.5199,
+        "supply": 14492
+      },
+      "Jin": {
+        "collection": "collectibles",
+        "floor": 0.5399,
+        "lastSalePrice": 0.25,
+        "supply": 40865
+      },
+      "Mog": {
+        "collection": "collectibles",
+        "floor": 0.54,
+        "lastSalePrice": 0.49,
+        "supply": 4616
+      },
+      "Mini Corn Maze": {
+        "collection": "collectibles",
+        "floor": 0.55,
+        "lastSalePrice": 0.5799,
+        "supply": 2721
+      },
+      "Fish Flags": {
+        "collection": "collectibles",
+        "floor": 0.59,
+        "lastSalePrice": 0.6,
+        "supply": 2827
+      },
+      "T-Rex Skull": {
+        "collection": "collectibles",
+        "floor": 0.6599,
+        "lastSalePrice": 0.6598,
+        "supply": 15426
+      },
+      "Wagon": {
+        "collection": "collectibles",
+        "floor": 0.6999,
+        "lastSalePrice": 0.6999,
+        "supply": 3151
+      },
+      "Sunflower Bear": {
+        "collection": "collectibles",
+        "floor": 0.7399,
+        "lastSalePrice": 0.735,
+        "supply": 2284
+      },
+      "Lifeguard Ring": {
+        "collection": "collectibles",
+        "floor": 0.75,
+        "lastSalePrice": 0.69,
+        "supply": 2316
+      },
+      "Vampire Bear": {
+        "collection": "collectibles",
+        "floor": 0.79,
+        "lastSalePrice": 0.301,
+        "supply": 4487
+      },
+      "Acorn House": {
+        "collection": "collectibles",
+        "floor": 0.799,
+        "lastSalePrice": 0.74,
+        "supply": 5472
+      },
+      "Paint Can": {
+        "collection": "collectibles",
+        "floor": 0.7997,
+        "lastSalePrice": 0.1401,
+        "supply": 1788
+      },
+      "Golden Christmas Stocking": {
+        "collection": "collectibles",
+        "floor": 0.8499,
+        "lastSalePrice": 0.2321,
+        "supply": 1746
+      },
+      "Petnip Plant": {
+        "collection": "collectibles",
+        "floor": 0.8499,
+        "lastSalePrice": 0.9389,
+        "supply": 7977
+      },
+      "Cow Scratcher": {
+        "collection": "collectibles",
+        "floor": 0.88,
+        "lastSalePrice": 0.8,
+        "supply": 2095
+      },
+      "Yellow Submarine Trophy": {
+        "collection": "collectibles",
+        "floor": 0.89,
+        "lastSalePrice": 0.9999,
+        "supply": 2827
+      },
+      "Dawn Flower": {
+        "collection": "collectibles",
+        "floor": 0.8998,
+        "lastSalePrice": 0.8998,
+        "supply": 2081
+      },
+      "Sunflower Coin": {
+        "collection": "collectibles",
+        "floor": 0.8999,
+        "lastSalePrice": 0.8,
+        "supply": 17548
+      },
+      "Golden Bonsai": {
+        "collection": "collectibles",
+        "floor": 0.9399,
+        "lastSalePrice": 0.2002,
+        "supply": 16581
+      },
+      "Anemone Flower": {
+        "collection": "collectibles",
+        "floor": 0.94,
+        "lastSalePrice": 0.9399,
+        "supply": 26498
+      },
+      "Hideaway Herman": {
+        "collection": "collectibles",
+        "floor": 0.95,
+        "lastSalePrice": 0.95,
+        "supply": 1281
+      },
+      "Eggplant Grill": {
+        "collection": "collectibles",
+        "floor": 1,
+        "lastSalePrice": 0.9999,
+        "supply": 1242
+      },
+      "Rich Bear": {
+        "collection": "collectibles",
+        "floor": 1.1,
+        "lastSalePrice": 1.0999,
+        "supply": 2530
+      },
+      "Spinning Wheel": {
+        "collection": "collectibles",
+        "floor": 1.1489,
+        "lastSalePrice": 0.4603,
+        "supply": 2608
+      },
+      "Dinosaur Bone": {
+        "collection": "collectibles",
+        "floor": 1.16,
+        "lastSalePrice": 0.9,
+        "supply": 3185
+      },
+      "Hapy Jar": {
+        "collection": "collectibles",
+        "floor": 1.18,
+        "lastSalePrice": 1.1798,
+        "supply": 1497
+      },
+      "Giant Acorn": {
+        "collection": "collectibles",
+        "floor": 1.2,
+        "lastSalePrice": 1.16,
+        "supply": 1755
+      },
+      "Love Chicken": {
+        "collection": "collectibles",
+        "floor": 1.2,
+        "lastSalePrice": 1.2,
+        "supply": 2616
+      },
+      "Igloo": {
+        "collection": "collectibles",
+        "floor": 1.23,
+        "lastSalePrice": 1.2444,
+        "supply": 1559
+      },
+      "Kite": {
+        "collection": "collectibles",
+        "floor": 1.2598,
+        "lastSalePrice": 0.22,
+        "supply": 3516
+      },
+      "Gaucho Rug": {
+        "collection": "collectibles",
+        "floor": 1.28,
+        "lastSalePrice": 1.2799,
+        "supply": 1371
+      },
+      "Green Holiday Ornament": {
+        "collection": "collectibles",
+        "floor": 1.29,
+        "lastSalePrice": 0.9699,
+        "supply": 1154
+      },
+      "Ugly Duckling": {
+        "collection": "collectibles",
+        "floor": 1.3,
+        "lastSalePrice": 1.2999,
+        "supply": 1548
+      },
+      "Imsety Jar": {
+        "collection": "collectibles",
+        "floor": 1.37,
+        "lastSalePrice": 1.39,
+        "supply": 781
+      },
+      "Scarab Beetle": {
+        "collection": "collectibles",
+        "floor": 1.5,
+        "lastSalePrice": 1.1,
+        "supply": 952
+      },
+      "Lifeguard Bear": {
+        "collection": "collectibles",
+        "floor": 1.5,
+        "lastSalePrice": 1.29,
+        "supply": 2901
+      },
+      "Paper Reed": {
+        "collection": "collectibles",
+        "floor": 1.5797,
+        "lastSalePrice": 0.3,
+        "supply": 881
+      },
+      "Bear Trap": {
+        "collection": "collectibles",
+        "floor": 1.58,
+        "lastSalePrice": 0.2501,
+        "supply": 849
+      },
+      "Snorkel Bear": {
+        "collection": "collectibles",
+        "floor": 1.6,
+        "lastSalePrice": 1.4988,
+        "supply": 2926
+      },
+      "Mermaid Cow": {
+        "collection": "collectibles",
+        "floor": 1.6,
+        "lastSalePrice": 1.59,
+        "supply": 706
+      },
+      "Christmas Candle": {
+        "collection": "collectibles",
+        "floor": 1.6299,
+        "lastSalePrice": 0.4006,
+        "supply": 1712
+      },
+      "Whale Bear": {
+        "collection": "collectibles",
+        "floor": 1.6499,
+        "lastSalePrice": 0.5001,
+        "supply": 5920
+      },
+      "Qebehsenuef Jar": {
+        "collection": "collectibles",
+        "floor": 1.66,
+        "lastSalePrice": 0.1002,
+        "supply": 774
+      },
+      "Easter Bear": {
+        "collection": "collectibles",
+        "floor": 1.7,
+        "lastSalePrice": 1.5999,
+        "supply": 2541
+      },
+      "Tiki Torch": {
+        "collection": "collectibles",
+        "floor": 1.8,
+        "lastSalePrice": 0.3,
+        "supply": 4931
+      },
+      "Clock": {
+        "collection": "collectibles",
+        "floor": 1.9,
+        "lastSalePrice": 0.5334,
+        "supply": 1131
+      },
+      "Meteorite": {
+        "collection": "collectibles",
+        "floor": 1.9,
+        "lastSalePrice": 1.1003,
+        "supply": 1146
+      },
+      "Salt Crystal Flower": {
+        "collection": "collectibles",
+        "floor": 1.92,
+        "lastSalePrice": 1.9,
+        "supply": 28492
+      },
+      "Duamutef Jar": {
+        "collection": "collectibles",
+        "floor": 1.9299,
+        "lastSalePrice": 1.949,
+        "supply": 896
+      },
+      "Orange Bunny Lantern": {
+        "collection": "collectibles",
+        "floor": 1.94,
+        "lastSalePrice": 1.8999,
+        "supply": 623
+      },
+      "Surfboard": {
+        "collection": "collectibles",
+        "floor": 1.979,
+        "lastSalePrice": 1.9789,
+        "supply": 955
+      },
+      "Rainbow": {
+        "collection": "collectibles",
+        "floor": 1.9899,
+        "lastSalePrice": 0.7601,
+        "supply": 1364
+      },
+      "Farmer Bath": {
+        "collection": "collectibles",
+        "floor": 2,
+        "lastSalePrice": 1,
+        "supply": 3112
+      },
+      "Heart Balloons": {
+        "collection": "collectibles",
+        "floor": 2,
+        "lastSalePrice": 1,
+        "supply": 4300
+      },
+      "War Tombstone": {
+        "collection": "collectibles",
+        "floor": 2,
+        "lastSalePrice": 1,
+        "supply": 2589
+      },
+      "Potato Statue": {
+        "collection": "collectibles",
+        "floor": 2,
+        "lastSalePrice": 2,
+        "supply": 5105
+      },
+      "Flamingo": {
+        "collection": "collectibles",
+        "floor": 2,
+        "lastSalePrice": 2,
+        "supply": 1773
+      },
+      "Beach Ball": {
+        "collection": "collectibles",
+        "floor": 2,
+        "lastSalePrice": 2,
+        "supply": 1598
+      },
+      "Easter Bush": {
+        "collection": "collectibles",
+        "floor": 2,
+        "lastSalePrice": 2,
+        "supply": 3274
+      },
+      "Crystal Shrimp": {
+        "collection": "collectibles",
+        "floor": 2,
+        "lastSalePrice": 2,
+        "supply": 705
+      },
+      "Turtle Bear": {
+        "collection": "collectibles",
+        "floor": 2.01,
+        "lastSalePrice": 0.559,
+        "supply": 3023
+      },
+      "Snowman": {
+        "collection": "collectibles",
+        "floor": 2.1949,
+        "lastSalePrice": 2.1941,
+        "supply": 1002
+      },
+      "Christmas Rug": {
+        "collection": "collectibles",
+        "floor": 2.249,
+        "lastSalePrice": 2.248,
+        "supply": 1723
+      },
+      "Sleepy Rug": {
+        "collection": "collectibles",
+        "floor": 2.49,
+        "lastSalePrice": 2.67,
+        "supply": 1120
+      },
+      "White Festive Fox": {
+        "collection": "collectibles",
+        "floor": 2.4989,
+        "lastSalePrice": 1.1,
+        "supply": 1447
+      },
+      "Lake Rug": {
+        "collection": "collectibles",
+        "floor": 2.4996,
+        "lastSalePrice": 0.7001,
+        "supply": 1568
+      },
+      "Enchanted Rose": {
+        "collection": "collectibles",
+        "floor": 2.55,
+        "lastSalePrice": 0.6,
+        "supply": 1045
+      },
+      "Cup of Chocolate": {
+        "collection": "collectibles",
+        "floor": 2.8,
+        "lastSalePrice": 1.5,
+        "supply": 358
+      },
+      "Gift Turtle": {
+        "collection": "collectibles",
+        "floor": 2.9899,
+        "lastSalePrice": 2.9999,
+        "supply": 501
+      },
+      "Rookie Rook": {
+        "collection": "collectibles",
+        "floor": 2.9997,
+        "lastSalePrice": 0.1201,
+        "supply": 583
+      },
+      "Cactus King": {
+        "collection": "collectibles",
+        "floor": 2.9997,
+        "lastSalePrice": 2.9,
+        "supply": 958
+      },
+      "Community Egg": {
+        "collection": "collectibles",
+        "floor": 2.9999,
+        "lastSalePrice": 1.2344,
+        "supply": 1099
+      },
+      "Speckled Kissing Fish": {
+        "collection": "collectibles",
+        "floor": 3,
+        "lastSalePrice": 1,
+        "supply": 300
+      },
+      "Goblet": {
+        "collection": "collectibles",
+        "floor": 3,
+        "lastSalePrice": 2,
+        "supply": 529
+      },
+      "Haunted Tomb": {
+        "collection": "collectibles",
+        "floor": 3.2479,
+        "lastSalePrice": 0.67,
+        "supply": 590
+      },
+      "Shroom Glow": {
+        "collection": "collectibles",
+        "floor": 3.3,
+        "lastSalePrice": 2,
+        "supply": 911
+      },
+      "Trainee Target": {
+        "collection": "collectibles",
+        "floor": 3.3299,
+        "lastSalePrice": 0.65,
+        "supply": 905
+      },
+      "Giant Dawn Mushroom": {
+        "collection": "collectibles",
+        "floor": 3.3999,
+        "lastSalePrice": 3.3998,
+        "supply": 1367
+      },
+      "Flower Cart": {
+        "collection": "collectibles",
+        "floor": 3.49,
+        "lastSalePrice": 2.1,
+        "supply": 1220
+      },
+      "Eggplant Bear": {
+        "collection": "collectibles",
+        "floor": 3.49,
+        "lastSalePrice": 3.4985,
+        "supply": 1291
+      },
+      "Clay Tablet": {
+        "collection": "collectibles",
+        "floor": 3.4977,
+        "lastSalePrice": 3.7999,
+        "supply": 1519
+      },
+      "Crop Circle": {
+        "collection": "collectibles",
+        "floor": 3.5,
+        "lastSalePrice": 3.4998,
+        "supply": 480
+      },
+      "Twister Rug": {
+        "collection": "collectibles",
+        "floor": 3.5,
+        "lastSalePrice": 3.5,
+        "supply": 1317
+      },
+      "Heart Air Balloon": {
+        "collection": "collectibles",
+        "floor": 3.5,
+        "lastSalePrice": 3.5,
+        "supply": 795
+      },
+      "Anubis Jackal": {
+        "collection": "collectibles",
+        "floor": 3.8898,
+        "lastSalePrice": 3.7998,
+        "supply": 535
+      },
+      "Silver Sentinel": {
+        "collection": "collectibles",
+        "floor": 3.8999,
+        "lastSalePrice": 1,
+        "supply": 584
+      },
+      "Holiday Decorative Totem": {
+        "collection": "collectibles",
+        "floor": 3.8999,
+        "lastSalePrice": 3,
+        "supply": 322
+      },
+      "Festive Toy Train": {
+        "collection": "collectibles",
+        "floor": 3.9699,
+        "lastSalePrice": 3.965,
+        "supply": 511
+      },
+      "Sunrise Bloom Rug": {
+        "collection": "collectibles",
+        "floor": 3.99,
+        "lastSalePrice": 3.98,
+        "supply": 488
+      },
+      "Snake in Jar": {
+        "collection": "collectibles",
+        "floor": 3.9997,
+        "lastSalePrice": 1.3001,
+        "supply": 393
+      },
+      "Golden Garrison": {
+        "collection": "collectibles",
+        "floor": 3.9999,
+        "lastSalePrice": 3.9,
+        "supply": 688
+      },
+      "Easter Basket": {
+        "collection": "collectibles",
+        "floor": 3.9999,
+        "lastSalePrice": 3.98,
+        "supply": 330
+      },
+      "Anchor": {
+        "collection": "collectibles",
+        "floor": 4,
+        "lastSalePrice": 1,
+        "supply": 799
+      },
+      "Generosity Flag": {
+        "collection": "collectibles",
+        "floor": 4,
+        "lastSalePrice": 1,
+        "supply": 500
+      },
+      "Sundial": {
+        "collection": "collectibles",
+        "floor": 4,
+        "lastSalePrice": 1.0002,
+        "supply": 670
+      },
+      "Haunted Stump": {
+        "collection": "collectibles",
+        "floor": 4,
+        "lastSalePrice": 1.5,
+        "supply": 699
+      },
+      "Astronaut Cow": {
+        "collection": "collectibles",
+        "floor": 4,
+        "lastSalePrice": 1.5,
+        "supply": 623
+      },
+      "Giant Carrot": {
+        "collection": "collectibles",
+        "floor": 4,
+        "lastSalePrice": 2,
+        "supply": 499
+      },
+      "Ant Queen": {
+        "collection": "collectibles",
+        "floor": 4,
+        "lastSalePrice": 4,
+        "supply": 350
+      },
+      "Rat King": {
+        "collection": "collectibles",
+        "floor": 4.2,
+        "lastSalePrice": 4.3,
+        "supply": 572
+      },
+      "Carrot House": {
+        "collection": "collectibles",
+        "floor": 4.3,
+        "lastSalePrice": 4,
+        "supply": 210
+      },
+      "Baozi": {
+        "collection": "collectibles",
+        "floor": 4.4897,
+        "lastSalePrice": 4.4896,
+        "supply": 1154
+      },
+      "Guillotine": {
+        "collection": "collectibles",
+        "floor": 4.5,
+        "lastSalePrice": 4.5,
+        "supply": 331
+      },
+      "Bullseye Board": {
+        "collection": "collectibles",
+        "floor": 4.7,
+        "lastSalePrice": 1.2001,
+        "supply": 296
+      },
+      "Definitely not a Flower": {
+        "collection": "collectibles",
+        "floor": 4.8,
+        "lastSalePrice": 0.7002,
+        "supply": 646
+      },
+      "Ho Ho oh oh…": {
+        "collection": "collectibles",
+        "floor": 4.96,
+        "lastSalePrice": 4.9599,
+        "supply": 239
+      },
+      "Witch's Cauldron": {
+        "collection": "collectibles",
+        "floor": 4.9799,
+        "lastSalePrice": 2.0001,
+        "supply": 329
+      },
+      "Fake Mouse": {
+        "collection": "collectibles",
+        "floor": 4.99,
+        "lastSalePrice": 2.1001,
+        "supply": 189
+      },
+      "Crow Rock": {
+        "collection": "collectibles",
+        "floor": 4.99,
+        "lastSalePrice": 4.7878,
+        "supply": 2115
+      },
+      "Observer": {
+        "collection": "collectibles",
+        "floor": 4.999,
+        "lastSalePrice": 2.2002,
+        "supply": 524
+      },
+      "Wicker Man": {
+        "collection": "collectibles",
+        "floor": 5,
+        "lastSalePrice": 2,
+        "supply": 1935
+      },
+      "Pet Bed": {
+        "collection": "collectibles",
+        "floor": 5,
+        "lastSalePrice": 2,
+        "supply": 300
+      },
+      "Lily Egg": {
+        "collection": "collectibles",
+        "floor": 5,
+        "lastSalePrice": 3,
+        "supply": 215
+      },
+      "Fountain": {
+        "collection": "collectibles",
+        "floor": 5,
+        "lastSalePrice": 4,
+        "supply": 10001
+      },
+      "Splendor Flag": {
+        "collection": "collectibles",
+        "floor": 5,
+        "lastSalePrice": 4,
+        "supply": 510
+      },
+      "Fisherman's Boat": {
+        "collection": "collectibles",
+        "floor": 5,
+        "lastSalePrice": 4,
+        "supply": 300
+      },
+      "Cluckapult": {
+        "collection": "collectibles",
+        "floor": 5,
+        "lastSalePrice": 4.0001,
+        "supply": 1331
+      },
+      "Sarcophagus": {
+        "collection": "collectibles",
+        "floor": 5,
+        "lastSalePrice": 4.9999,
+        "supply": 465
+      },
+      "Christmas Bear": {
+        "collection": "collectibles",
+        "floor": 5,
+        "lastSalePrice": 5,
+        "supply": 1777
+      },
+      "Collectible Bear": {
+        "collection": "collectibles",
+        "floor": 5,
+        "lastSalePrice": 5,
+        "supply": 750
+      },
+      "Cyborg Bear": {
+        "collection": "collectibles",
+        "floor": 5,
+        "lastSalePrice": 5,
+        "supply": 763
+      },
+      "Sand Golem": {
+        "collection": "collectibles",
+        "floor": 5,
+        "lastSalePrice": 5,
+        "supply": 458
+      },
+      "Paw Prints Rug": {
+        "collection": "collectibles",
+        "floor": 5,
+        "lastSalePrice": 5,
+        "supply": 323
+      },
+      "Mechanical Bull": {
+        "collection": "collectibles",
+        "floor": 5.29,
+        "lastSalePrice": 3,
+        "supply": 555
+      },
+      "Flower Rug": {
+        "collection": "collectibles",
+        "floor": 5.47,
+        "lastSalePrice": 5.4699,
+        "supply": 1038
+      },
+      "Devil Bear": {
+        "collection": "collectibles",
+        "floor": 5.64,
+        "lastSalePrice": 5.8,
+        "supply": 647
+      },
+      "Mimic Egg": {
+        "collection": "collectibles",
+        "floor": 5.7,
+        "lastSalePrice": 3,
+        "supply": 351
+      },
+      "Penguin Surprise": {
+        "collection": "collectibles",
+        "floor": 5.9792,
+        "lastSalePrice": 2,
+        "supply": 385
+      },
+      "Angel Bear": {
+        "collection": "collectibles",
+        "floor": 5.9799,
+        "lastSalePrice": 4,
+        "supply": 416
+      },
+      "Frozen Meat": {
+        "collection": "collectibles",
+        "floor": 5.99,
+        "lastSalePrice": 2,
+        "supply": 1893
+      },
+      "Chess Rug": {
+        "collection": "collectibles",
+        "floor": 5.99,
+        "lastSalePrice": 5.9899,
+        "supply": 1256
+      },
+      "Devotion Flag": {
+        "collection": "collectibles",
+        "floor": 5.9949,
+        "lastSalePrice": 5.99,
+        "supply": 500
+      },
+      "Valentine Bear": {
+        "collection": "collectibles",
+        "floor": 5.9999,
+        "lastSalePrice": 5,
+        "supply": 664
+      },
+      "Giant Isopod": {
+        "collection": "collectibles",
+        "floor": 5.9999,
+        "lastSalePrice": 5,
+        "supply": 584
+      },
+      "Homeless Tent": {
+        "collection": "collectibles",
+        "floor": 6,
+        "lastSalePrice": 3,
+        "supply": 1006
+      },
+      "Beta Bear": {
+        "collection": "collectibles",
+        "floor": 6,
+        "lastSalePrice": 3,
+        "supply": 786
+      },
+      "Rocket Statue": {
+        "collection": "collectibles",
+        "floor": 6,
+        "lastSalePrice": 4,
+        "supply": 250
+      },
+      "Pufferfish": {
+        "collection": "collectibles",
+        "floor": 6,
+        "lastSalePrice": 4,
+        "supply": 180
+      },
+      "Earn Alliance Banner": {
+        "collection": "collectibles",
+        "floor": 6,
+        "lastSalePrice": 5,
+        "supply": 2505
+      },
+      "Pet Bowls": {
+        "collection": "collectibles",
+        "floor": 6.3682,
+        "lastSalePrice": 6.3681,
+        "supply": 13190
+      },
+      "Pet Tree": {
+        "collection": "collectibles",
+        "floor": 6.48,
+        "lastSalePrice": 2,
+        "supply": 176
+      },
+      "Hammock": {
+        "collection": "collectibles",
+        "floor": 6.7,
+        "lastSalePrice": 1.7,
+        "supply": 404
+      },
+      "Red Holiday Ornament": {
+        "collection": "collectibles",
+        "floor": 7,
+        "lastSalePrice": 1.8,
+        "supply": 293
+      },
+      "Floating Toy": {
+        "collection": "collectibles",
+        "floor": 7,
+        "lastSalePrice": 3.4242,
+        "supply": 284
+      },
+      "War Skull": {
+        "collection": "collectibles",
+        "floor": 7,
+        "lastSalePrice": 5,
+        "supply": 3356
+      },
+      "Christmas Snow Globe": {
+        "collection": "collectibles",
+        "floor": 7,
+        "lastSalePrice": 5,
+        "supply": 1538
+      },
+      "Sapo Travessuras": {
+        "collection": "collectibles",
+        "floor": 7,
+        "lastSalePrice": 6.9,
+        "supply": 829
+      },
+      "Kraken Head": {
+        "collection": "collectibles",
+        "floor": 7,
+        "lastSalePrice": 7,
+        "supply": 399
+      },
+      "Green Field Rug": {
+        "collection": "collectibles",
+        "floor": 7,
+        "lastSalePrice": 8,
+        "supply": 263
+      },
+      "Halloween Scarecrow": {
+        "collection": "collectibles",
+        "floor": 7.4,
+        "lastSalePrice": 7.5899,
+        "supply": 503
+      },
+      "Flower-Scribed Statue": {
+        "collection": "collectibles",
+        "floor": 7.9999,
+        "lastSalePrice": 1.1,
+        "supply": 316
+      },
+      "Mysterious Head": {
+        "collection": "collectibles",
+        "floor": 9,
+        "lastSalePrice": 2,
+        "supply": 550
+      },
+      "Nyon Statue": {
+        "collection": "collectibles",
+        "floor": 9,
+        "lastSalePrice": 3,
+        "supply": 1000
+      },
+      "Fat Crab": {
+        "collection": "collectibles",
+        "floor": 9,
+        "lastSalePrice": 5,
+        "supply": 180
+      },
+      "Goblin Crown": {
+        "collection": "collectibles",
+        "floor": 9,
+        "lastSalePrice": 9,
+        "supply": 5003
+      },
+      "Baby Sheep": {
+        "collection": "collectibles",
+        "floor": 9.9999,
+        "lastSalePrice": 8,
+        "supply": 355
+      },
+      "Santa Penguin": {
+        "collection": "collectibles",
+        "floor": 10,
+        "lastSalePrice": 6,
+        "supply": 510
+      },
+      "Cerberus": {
+        "collection": "collectibles",
+        "floor": 10,
+        "lastSalePrice": 7.5,
+        "supply": 534
+      },
+      "White Bunny Lantern": {
+        "collection": "collectibles",
+        "floor": 10,
+        "lastSalePrice": 9.9,
+        "supply": 83
+      },
+      "Sky Pillar": {
+        "collection": "collectibles",
+        "floor": 10,
+        "lastSalePrice": 11,
+        "supply": 566
+      },
+      "Palm Tree": {
+        "collection": "collectibles",
+        "floor": 11,
+        "lastSalePrice": 6,
+        "supply": 500
+      },
+      "Tea Rug": {
+        "collection": "collectibles",
+        "floor": 11,
+        "lastSalePrice": 10,
+        "supply": 194
+      },
+      "Benevolence Flag": {
+        "collection": "collectibles",
+        "floor": 11,
+        "lastSalePrice": 10.9,
+        "supply": 500
+      },
+      "Sapo Docuras": {
+        "collection": "collectibles",
+        "floor": 11.99,
+        "lastSalePrice": 11.5,
+        "supply": 805
+      },
+      "Shifty Sheldon": {
+        "collection": "collectibles",
+        "floor": 12.9999,
+        "lastSalePrice": 3,
+        "supply": 249
+      },
+      "Blossom Royale": {
+        "collection": "collectibles",
+        "floor": 13,
+        "lastSalePrice": 6,
+        "supply": 149
+      },
+      "Paint Buckets": {
+        "collection": "collectibles",
+        "floor": 13.949,
+        "lastSalePrice": 9.9999,
+        "supply": 206
+      },
+      "Vampire Coffin": {
+        "collection": "collectibles",
+        "floor": 13.999,
+        "lastSalePrice": 9,
+        "supply": 143
+      },
+      "Sunflower Statue": {
+        "collection": "collectibles",
+        "floor": 14,
+        "lastSalePrice": 1,
+        "supply": 1019
+      },
+      "Penguin Pool": {
+        "collection": "collectibles",
+        "floor": 14,
+        "lastSalePrice": 5,
+        "supply": 264
+      },
+      "Karkinos": {
+        "collection": "collectibles",
+        "floor": 14,
+        "lastSalePrice": 12,
+        "supply": 4280
+      },
+      "Blue Slime Balloon": {
+        "collection": "collectibles",
+        "floor": 14.289,
+        "lastSalePrice": 8,
+        "supply": 187
+      },
+      "Bumpkin Rug": {
+        "collection": "collectibles",
+        "floor": 14.8,
+        "lastSalePrice": 12,
+        "supply": 100
+      },
+      "Winter Alpaca": {
+        "collection": "collectibles",
+        "floor": 14.95,
+        "lastSalePrice": 14.8888,
+        "supply": 210
+      },
+      "Rainbow Flower": {
+        "collection": "collectibles",
+        "floor": 15,
+        "lastSalePrice": 8,
+        "supply": 168
+      },
+      "Capybara": {
+        "collection": "collectibles",
+        "floor": 16,
+        "lastSalePrice": 15.9499,
+        "supply": 462
+      },
+      "Rainbow Well": {
+        "collection": "collectibles",
+        "floor": 16.7798,
+        "lastSalePrice": 7,
+        "supply": 193
+      },
+      "UFO": {
+        "collection": "collectibles",
+        "floor": 17,
+        "lastSalePrice": 5,
+        "supply": 250
+      },
+      "Oasis": {
+        "collection": "collectibles",
+        "floor": 17,
+        "lastSalePrice": 6,
+        "supply": 350
+      },
+      "Orange Tunnel Bunny": {
+        "collection": "collectibles",
+        "floor": 17,
+        "lastSalePrice": 9,
+        "supply": 538
+      },
+      "Baobab Tree": {
+        "collection": "collectibles",
+        "floor": 17.4999,
+        "lastSalePrice": 17,
+        "supply": 274
+      },
+      "Victoria Sisters": {
+        "collection": "collectibles",
+        "floor": 17.5,
+        "lastSalePrice": 17.5,
+        "supply": 9030
+      },
+      "White Tunnel Bunny": {
+        "collection": "collectibles",
+        "floor": 18.58,
+        "lastSalePrice": 19,
+        "supply": 156
+      },
+      "Fancy Rug": {
+        "collection": "collectibles",
+        "floor": 18.74,
+        "lastSalePrice": 6.1,
+        "supply": 175
+      },
+      "Genie Bear": {
+        "collection": "collectibles",
+        "floor": 19,
+        "lastSalePrice": 12.2,
+        "supply": 218
+      },
+      "Pony Toy": {
+        "collection": "collectibles",
+        "floor": 19.98,
+        "lastSalePrice": 15,
+        "supply": 102
+      },
+      "Red Slime Balloon": {
+        "collection": "collectibles",
+        "floor": 20,
+        "lastSalePrice": 16,
+        "supply": 76
+      },
+      "Sunlit Citadel": {
+        "collection": "collectibles",
+        "floor": 20.9899,
+        "lastSalePrice": 7,
+        "supply": 160
+      },
+      "Haunted House": {
+        "collection": "collectibles",
+        "floor": 21.8,
+        "lastSalePrice": 14.1,
+        "supply": 311
+      },
+      "Regular Pawn": {
+        "collection": "collectibles",
+        "floor": 22,
+        "lastSalePrice": 4,
+        "supply": 265
+      },
+      "Raveyard": {
+        "collection": "collectibles",
+        "floor": 22,
+        "lastSalePrice": 11.9999,
+        "supply": 161
+      },
+      "Beach Umbrella": {
+        "collection": "collectibles",
+        "floor": 22,
+        "lastSalePrice": 22,
+        "supply": 123
+      },
+      "Purple Trail": {
+        "collection": "collectibles",
+        "floor": 23,
+        "lastSalePrice": 23,
+        "supply": 6752
+      },
+      "Flamingo Chicken": {
+        "collection": "collectibles",
+        "floor": 23.9995,
+        "lastSalePrice": 19.1561,
+        "supply": 3660
+      },
+      "Easter Bunny": {
+        "collection": "collectibles",
+        "floor": 24,
+        "lastSalePrice": 24,
+        "supply": 45998
+      },
+      "Jelly Lamp": {
+        "collection": "collectibles",
+        "floor": 24.28,
+        "lastSalePrice": 24.2799,
+        "supply": 581
+      },
+      "Sunflower Tombstone": {
+        "collection": "collectibles",
+        "floor": 25,
+        "lastSalePrice": 12,
+        "supply": 1148
+      },
+      "Pharaoh Chicken": {
+        "collection": "collectibles",
+        "floor": 27.7894,
+        "lastSalePrice": 22.0012,
+        "supply": 1311
+      },
+      "Black Sheep": {
+        "collection": "collectibles",
+        "floor": 28,
+        "lastSalePrice": 4,
+        "supply": 110
+      },
+      "Speed Chicken": {
+        "collection": "collectibles",
+        "floor": 28,
+        "lastSalePrice": 26,
+        "supply": 16954
+      },
+      "Spa Sheep": {
+        "collection": "collectibles",
+        "floor": 29.779,
+        "lastSalePrice": 25.2,
+        "supply": 552
+      },
+      "Teeth Toy": {
+        "collection": "collectibles",
+        "floor": 30,
+        "lastSalePrice": 1.1002,
+        "supply": 93
+      },
+      "Marty": {
+        "collection": "collectibles",
+        "floor": 31.888,
+        "lastSalePrice": 16.01,
+        "supply": 101
+      },
+      "Spooky Tree": {
+        "collection": "collectibles",
+        "floor": 32,
+        "lastSalePrice": 19.99,
+        "supply": 171
+      },
+      "Pablo The Bunny": {
+        "collection": "collectibles",
+        "floor": 33,
+        "lastSalePrice": 33,
+        "supply": 4455
+      },
+      "Giant Gold Bone": {
+        "collection": "collectibles",
+        "floor": 33.9998,
+        "lastSalePrice": 29,
+        "supply": 1847
+      },
+      "White Crow": {
+        "collection": "collectibles",
+        "floor": 35,
+        "lastSalePrice": 34,
+        "supply": 400
+      },
+      "Blossom Tree": {
+        "collection": "collectibles",
+        "floor": 36,
+        "lastSalePrice": 25,
+        "supply": 250
+      },
+      "Potent Potato": {
+        "collection": "collectibles",
+        "floor": 36.8969,
+        "lastSalePrice": 34,
+        "supply": 534
+      },
+      "Nana": {
+        "collection": "collectibles",
+        "floor": 37.999,
+        "lastSalePrice": 37,
+        "supply": 1956
+      },
+      "Janitor Chicken": {
+        "collection": "collectibles",
+        "floor": 39.8859,
+        "lastSalePrice": 33.6801,
+        "supply": 2722
+      },
+      "Banana Chicken": {
+        "collection": "collectibles",
+        "floor": 39.9899,
+        "lastSalePrice": 35.1,
+        "supply": 1810
+      },
+      "Novice Knight": {
+        "collection": "collectibles",
+        "floor": 40,
+        "lastSalePrice": 21,
+        "supply": 139
+      },
+      "Chicory": {
+        "collection": "collectibles",
+        "floor": 40,
+        "lastSalePrice": 42,
+        "supply": 7689
+      },
+      "Fat Chicken": {
+        "collection": "collectibles",
+        "floor": 40.8,
+        "lastSalePrice": 37,
+        "supply": 17957
+      },
+      "Reelmaster's Chair": {
+        "collection": "collectibles",
+        "floor": 40.9,
+        "lastSalePrice": 40.79,
+        "supply": 2479
+      },
+      "Mermaid Sheep": {
+        "collection": "collectibles",
+        "floor": 41.5,
+        "lastSalePrice": 43.9939,
+        "supply": 589
+      },
+      "Hungry Hare": {
+        "collection": "collectibles",
+        "floor": 41.99,
+        "lastSalePrice": 35,
+        "supply": 546
+      },
+      "Cobalt": {
+        "collection": "collectibles",
+        "floor": 42,
+        "lastSalePrice": 42.9999,
+        "supply": 1384
+      },
+      "Rich Chicken": {
+        "collection": "collectibles",
+        "floor": 42.9999,
+        "lastSalePrice": 34.0031,
+        "supply": 16864
+      },
+      "Clementine": {
+        "collection": "collectibles",
+        "floor": 43,
+        "lastSalePrice": 30,
+        "supply": 1299
+      },
+      "Obie": {
+        "collection": "collectibles",
+        "floor": 43,
+        "lastSalePrice": 39,
+        "supply": 2600
+      },
+      "Alien Chicken": {
+        "collection": "collectibles",
+        "floor": 43,
+        "lastSalePrice": 42,
+        "supply": 1188
+      },
+      "Radical Radish": {
+        "collection": "collectibles",
+        "floor": 43.87,
+        "lastSalePrice": 43.8699,
+        "supply": 484
+      },
+      "Red Nose Reindeer": {
+        "collection": "collectibles",
+        "floor": 44,
+        "lastSalePrice": 25,
+        "supply": 103
+      },
+      "Stellar Sunflower": {
+        "collection": "collectibles",
+        "floor": 46.45,
+        "lastSalePrice": 46.438,
+        "supply": 503
+      },
+      "Sleepy Chicken": {
+        "collection": "collectibles",
+        "floor": 46.9939,
+        "lastSalePrice": 37.0001,
+        "supply": 2962
+      },
+      "Mushroom House": {
+        "collection": "collectibles",
+        "floor": 47,
+        "lastSalePrice": 42,
+        "supply": 2048
+      },
+      "Rubber Ducky": {
+        "collection": "collectibles",
+        "floor": 48,
+        "lastSalePrice": 8,
+        "supply": 100
+      },
+      "Dino Egg Trophy": {
+        "collection": "collectibles",
+        "floor": 48,
+        "lastSalePrice": 47.9999,
+        "supply": 5429
+      },
+      "Goblin Rug": {
+        "collection": "collectibles",
+        "floor": 50,
+        "lastSalePrice": 25,
+        "supply": 50
+      },
+      "Desert Rose": {
+        "collection": "collectibles",
+        "floor": 50,
+        "lastSalePrice": 49.999,
+        "supply": 7110
+      },
+      "Knight Chicken": {
+        "collection": "collectibles",
+        "floor": 52.98,
+        "lastSalePrice": 49.0002,
+        "supply": 1487
+      },
+      "Squid Chicken": {
+        "collection": "collectibles",
+        "floor": 53.998,
+        "lastSalePrice": 53.9979,
+        "supply": 3406
+      },
+      "Fake Treasure": {
+        "collection": "collectibles",
+        "floor": 53.9999,
+        "lastSalePrice": 20.0001,
+        "supply": 53
+      },
+      "Lady Bug": {
+        "collection": "collectibles",
+        "floor": 54,
+        "lastSalePrice": 54,
+        "supply": 2535
+      },
+      "Oaken": {
+        "collection": "collectibles",
+        "floor": 60,
+        "lastSalePrice": 54.8995,
+        "supply": 1949
+      },
+      "Nurse Sheep": {
+        "collection": "collectibles",
+        "floor": 61,
+        "lastSalePrice": 60,
+        "supply": 220
+      },
+      "Astronaut Sheep": {
+        "collection": "collectibles",
+        "floor": 67,
+        "lastSalePrice": 61,
+        "supply": 501
+      },
+      "Giant Zucchini": {
+        "collection": "collectibles",
+        "floor": 68.9,
+        "lastSalePrice": 59.3,
+        "supply": 587
+      },
+      "Vinny": {
+        "collection": "collectibles",
+        "floor": 68.9969,
+        "lastSalePrice": 60,
+        "supply": 1799
+      },
+      "Maneki Neko": {
+        "collection": "collectibles",
+        "floor": 72,
+        "lastSalePrice": 69,
+        "supply": 6840
+      },
+      "Peeled Potato": {
+        "collection": "collectibles",
+        "floor": 74,
+        "lastSalePrice": 63,
+        "supply": 1000
+      },
+      "Meerkat": {
+        "collection": "collectibles",
+        "floor": 74,
+        "lastSalePrice": 73.9999,
+        "supply": 4133
+      },
+      "Cabbage Boy": {
+        "collection": "collectibles",
+        "floor": 79,
+        "lastSalePrice": 71,
+        "supply": 1050
+      },
+      "Royal Throne": {
+        "collection": "collectibles",
+        "floor": 80,
+        "lastSalePrice": 20,
+        "supply": 60
+      },
+      "Rice Panda": {
+        "collection": "collectibles",
+        "floor": 80,
+        "lastSalePrice": 79.8,
+        "supply": 2116
+      },
+      "Giant Yam": {
+        "collection": "collectibles",
+        "floor": 82,
+        "lastSalePrice": 77.0002,
+        "supply": 1433
+      },
+      "Lemon Frog": {
+        "collection": "collectibles",
+        "floor": 84.9916,
+        "lastSalePrice": 67.5001,
+        "supply": 2465
+      },
+      "Poppy": {
+        "collection": "collectibles",
+        "floor": 90,
+        "lastSalePrice": 64,
+        "supply": 2300
+      },
+      "Summer Chicken": {
+        "collection": "collectibles",
+        "floor": 90,
+        "lastSalePrice": 85,
+        "supply": 1586
+      },
+      "Pink Dolphin": {
+        "collection": "collectibles",
+        "floor": 98.4,
+        "lastSalePrice": 94,
+        "supply": 1581
+      },
+      "Foliant": {
+        "collection": "collectibles",
+        "floor": 100,
+        "lastSalePrice": 95,
+        "supply": 1621
+      },
+      "Frozen Cow": {
+        "collection": "collectibles",
+        "floor": 103.9999,
+        "lastSalePrice": 91,
+        "supply": 227
+      },
+      "Undead Rooster": {
+        "collection": "collectibles",
+        "floor": 106,
+        "lastSalePrice": 100,
+        "supply": 3084
+      },
+      "Jellyfish": {
+        "collection": "collectibles",
+        "floor": 108,
+        "lastSalePrice": 107.9999,
+        "supply": 1548
+      },
+      "Spa Cow": {
+        "collection": "collectibles",
+        "floor": 114,
+        "lastSalePrice": 100,
+        "supply": 725
+      },
+      "Soil Krabby": {
+        "collection": "collectibles",
+        "floor": 123,
+        "lastSalePrice": 92.01,
+        "supply": 1583
+      },
+      "Reveling Lemon": {
+        "collection": "collectibles",
+        "floor": 123.4389,
+        "lastSalePrice": 122.4389,
+        "supply": 1852
+      },
+      "Golden Bear Head": {
+        "collection": "collectibles",
+        "floor": 125,
+        "lastSalePrice": 25,
+        "supply": 50
+      },
+      "Squirrel Monkey": {
+        "collection": "collectibles",
+        "floor": 126,
+        "lastSalePrice": 120,
+        "supply": 1035
+      },
+      "Frozen Sheep": {
+        "collection": "collectibles",
+        "floor": 127.8,
+        "lastSalePrice": 73.112,
+        "supply": 150
+      },
+      "Alba": {
+        "collection": "collectibles",
+        "floor": 128,
+        "lastSalePrice": 108,
+        "supply": 800
+      },
+      "Battle Fish": {
+        "collection": "collectibles",
+        "floor": 128.999,
+        "lastSalePrice": 88.001,
+        "supply": 197
+      },
+      "Mammoth": {
+        "collection": "collectibles",
+        "floor": 129,
+        "lastSalePrice": 129,
+        "supply": 855
+      },
+      "Flower Fox": {
+        "collection": "collectibles",
+        "floor": 130,
+        "lastSalePrice": 90.5,
+        "supply": 3248
+      },
+      "Baby Cow": {
+        "collection": "collectibles",
+        "floor": 135,
+        "lastSalePrice": 113,
+        "supply": 577
+      },
+      "Kernaldo": {
+        "collection": "collectibles",
+        "floor": 138.9999,
+        "lastSalePrice": 130,
+        "supply": 2769
+      },
+      "Queen Cornelia": {
+        "collection": "collectibles",
+        "floor": 140,
+        "lastSalePrice": 126,
+        "supply": 1050
+      },
+      "Lemon Shark": {
+        "collection": "collectibles",
+        "floor": 143,
+        "lastSalePrice": 142.899,
+        "supply": 733
+      },
+      "Carrot Sword": {
+        "collection": "collectibles",
+        "floor": 148,
+        "lastSalePrice": 139,
+        "supply": 1001
+      },
+      "Grain Grinder": {
+        "collection": "collectibles",
+        "floor": 148.7789,
+        "lastSalePrice": 140.2,
+        "supply": 2777
+      },
+      "Miffy": {
+        "collection": "collectibles",
+        "floor": 149,
+        "lastSalePrice": 40,
+        "supply": 193
+      },
+      "Tiki Totem": {
+        "collection": "collectibles",
+        "floor": 149,
+        "lastSalePrice": 140,
+        "supply": 7880
+      },
+      "Freya Fox": {
+        "collection": "collectibles",
+        "floor": 150,
+        "lastSalePrice": 149,
+        "supply": 499
+      },
+      "Speed Trap": {
+        "collection": "collectibles",
+        "floor": 161,
+        "lastSalePrice": 128,
+        "supply": 170
+      },
+      "Observatory": {
+        "collection": "collectibles",
+        "floor": 161,
+        "lastSalePrice": 162,
+        "supply": 5563
+      },
+      "Soybliss": {
+        "collection": "collectibles",
+        "floor": 164,
+        "lastSalePrice": 147,
+        "supply": 529
+      },
+      "Poseidon": {
+        "collection": "collectibles",
+        "floor": 170,
+        "lastSalePrice": 169,
+        "supply": 883
+      },
+      "Pyramid": {
+        "collection": "collectibles",
+        "floor": 179,
+        "lastSalePrice": 25,
+        "supply": 65
+      },
+      "Swiss Whiskers": {
+        "collection": "collectibles",
+        "floor": 184,
+        "lastSalePrice": 163,
+        "supply": 520
+      },
+      "Nancy": {
+        "collection": "collectibles",
+        "floor": 193,
+        "lastSalePrice": 192,
+        "supply": 17857
+      },
+      "Crim Peckster": {
+        "collection": "collectibles",
+        "floor": 199,
+        "lastSalePrice": 176,
+        "supply": 1770
+      },
+      "Longhorn Cowfish": {
+        "collection": "collectibles",
+        "floor": 200,
+        "lastSalePrice": 193,
+        "supply": 916
+      },
+      "Genie Lamp": {
+        "collection": "collectibles",
+        "floor": 202,
+        "lastSalePrice": 110.2,
+        "supply": 162
+      },
+      "Skill Shrimpy": {
+        "collection": "collectibles",
+        "floor": 209.9999,
+        "lastSalePrice": 203,
+        "supply": 2318
+      },
+      "Tunnel Mole": {
+        "collection": "collectibles",
+        "floor": 210,
+        "lastSalePrice": 215,
+        "supply": 9998
+      },
+      "Tuxedo Claus": {
+        "collection": "collectibles",
+        "floor": 222,
+        "lastSalePrice": 69,
+        "supply": 64
+      },
+      "El Pollo Veloz": {
+        "collection": "collectibles",
+        "floor": 223,
+        "lastSalePrice": 192.001,
+        "supply": 1619
+      },
+      "Lunar Calendar": {
+        "collection": "collectibles",
+        "floor": 235,
+        "lastSalePrice": 222.0001,
+        "supply": 6211
+      },
+      "Rooster": {
+        "collection": "collectibles",
+        "floor": 235,
+        "lastSalePrice": 235,
+        "supply": 2510
+      },
+      "Dr Cow": {
+        "collection": "collectibles",
+        "floor": 240,
+        "lastSalePrice": 259,
+        "supply": 486
+      },
+      "Maximus": {
+        "collection": "collectibles",
+        "floor": 247,
+        "lastSalePrice": 203,
+        "supply": 400
+      },
+      "Tin Turtle": {
+        "collection": "collectibles",
+        "floor": 270,
+        "lastSalePrice": 270,
+        "supply": 1142
+      },
+      "Ayam Cemani": {
+        "collection": "collectibles",
+        "floor": 274,
+        "lastSalePrice": 235,
+        "supply": 1828
+      },
+      "Nautilus": {
+        "collection": "collectibles",
+        "floor": 275,
+        "lastSalePrice": 220,
+        "supply": 247
+      },
+      "Moo-ver": {
+        "collection": "collectibles",
+        "floor": 290,
+        "lastSalePrice": 275,
+        "supply": 810
+      },
+      "Cabbage Girl": {
+        "collection": "collectibles",
+        "floor": 299,
+        "lastSalePrice": 272,
+        "supply": 364
+      },
+      "Cannonball": {
+        "collection": "collectibles",
+        "floor": 300,
+        "lastSalePrice": 250,
+        "supply": 895
+      },
+      "Heart of Davy Jones": {
+        "collection": "collectibles",
+        "floor": 304,
+        "lastSalePrice": 192,
+        "supply": 999
+      },
+      "Sea Arch": {
+        "collection": "collectibles",
+        "floor": 344,
+        "lastSalePrice": 199,
+        "supply": 35
+      },
+      "Super Star": {
+        "collection": "collectibles",
+        "floor": 344,
+        "lastSalePrice": 308.6,
+        "supply": 481
+      },
+      "Fruit Tune Box": {
+        "collection": "collectibles",
+        "floor": 350,
+        "lastSalePrice": 358.9999,
+        "supply": 1552
+      },
+      "Rock Golem": {
+        "collection": "collectibles",
+        "floor": 387,
+        "lastSalePrice": 350,
+        "supply": 3021
+      },
+      "Rocky the Mole": {
+        "collection": "collectibles",
+        "floor": 389,
+        "lastSalePrice": 334,
+        "supply": 3390
+      },
+      "Mysterious Parsnip": {
+        "collection": "collectibles",
+        "floor": 395,
+        "lastSalePrice": 395,
+        "supply": 512
+      },
+      "Black Bearry": {
+        "collection": "collectibles",
+        "floor": 396,
+        "lastSalePrice": 395,
+        "supply": 534
+      },
+      "King of Bears": {
+        "collection": "collectibles",
+        "floor": 398,
+        "lastSalePrice": 340,
+        "supply": 503
+      },
+      "Pet Rug": {
+        "collection": "collectibles",
+        "floor": 400,
+        "lastSalePrice": 500,
+        "supply": 10
+      },
+      "Hungry Caterpillar": {
+        "collection": "collectibles",
+        "floor": 414,
+        "lastSalePrice": 250,
+        "supply": 355
+      },
+      "Lunar Temple": {
+        "collection": "collectibles",
+        "floor": 429,
+        "lastSalePrice": 432,
+        "supply": 596
+      },
+      "Sir Goldensnout": {
+        "collection": "collectibles",
+        "floor": 482,
+        "lastSalePrice": 380,
+        "supply": 525
+      },
+      "Humming Bird": {
+        "collection": "collectibles",
+        "floor": 512,
+        "lastSalePrice": 420,
+        "supply": 329
+      },
+      "Crimstone Clam": {
+        "collection": "collectibles",
+        "floor": 525,
+        "lastSalePrice": 500,
+        "supply": 582
+      },
+      "Knowledge Crab": {
+        "collection": "collectibles",
+        "floor": 599,
+        "lastSalePrice": 432,
+        "supply": 500
+      },
+      "Toxic Tuft": {
+        "collection": "collectibles",
+        "floor": 635,
+        "lastSalePrice": 315,
+        "supply": 73
+      },
+      "Giant Artichoke": {
+        "collection": "collectibles",
+        "floor": 640,
+        "lastSalePrice": 599.999,
+        "supply": 137
+      },
+      "Mootant": {
+        "collection": "collectibles",
+        "floor": 669,
+        "lastSalePrice": 400,
+        "supply": 90
+      },
+      "Gnome": {
+        "collection": "collectibles",
+        "floor": 694,
+        "lastSalePrice": 694,
+        "supply": 784
+      },
+      "Woody the Beaver": {
+        "collection": "collectibles",
+        "floor": 699,
+        "lastSalePrice": 611,
+        "supply": 3328
+      },
+      "The Sunflower Man Statue": {
+        "collection": "collectibles",
+        "floor": 700,
+        "lastSalePrice": 175,
+        "supply": 25
+      },
+      "Giant Turnip": {
+        "collection": "collectibles",
+        "floor": 731,
+        "lastSalePrice": 650,
+        "supply": 350
+      },
+      "Moon Fox Statue": {
+        "collection": "collectibles",
+        "floor": 770,
+        "lastSalePrice": 555,
+        "supply": 30
+      },
+      "Grape Granny": {
+        "collection": "collectibles",
+        "floor": 780,
+        "lastSalePrice": 698,
+        "supply": 530
+      },
+      "Scarecrow": {
+        "collection": "collectibles",
+        "floor": 845,
+        "lastSalePrice": 788,
+        "supply": 4999
+      },
+      "Cluckulator": {
+        "collection": "collectibles",
+        "floor": 888,
+        "lastSalePrice": 720,
+        "supply": 470
+      },
+      "Crimson Carp": {
+        "collection": "collectibles",
+        "floor": 890,
+        "lastSalePrice": 550,
+        "supply": 117
+      },
+      "Sunflower Rock": {
+        "collection": "collectibles",
+        "floor": 945,
+        "lastSalePrice": 80,
+        "supply": 152
+      },
+      "Jester in a box": {
+        "collection": "collectibles",
+        "floor": 990,
+        "lastSalePrice": 50,
+        "supply": 67
+      },
+      "Nugget": {
+        "collection": "collectibles",
+        "floor": 992,
+        "lastSalePrice": 746,
+        "supply": 1020
+      },
+      "Parasaur Skull": {
+        "collection": "collectibles",
+        "floor": 994,
+        "lastSalePrice": 100,
+        "supply": 35
+      },
+      "Giant Onion": {
+        "collection": "collectibles",
+        "floor": 1017,
+        "lastSalePrice": 861,
+        "supply": 400
+      },
+      "Navigation Table": {
+        "collection": "collectibles",
+        "floor": 1024,
+        "lastSalePrice": 821,
+        "supply": 180
+      },
+      "Tomato Clown": {
+        "collection": "collectibles",
+        "floor": 1050,
+        "lastSalePrice": 825,
+        "supply": 300
+      },
+      "Sheaf of Plenty": {
+        "collection": "collectibles",
+        "floor": 1059,
+        "lastSalePrice": 929,
+        "supply": 663
+      },
+      "Autumn Guardian": {
+        "collection": "collectibles",
+        "floor": 1088,
+        "lastSalePrice": 1000,
+        "supply": 325
+      },
+      "Giant Kale": {
+        "collection": "collectibles",
+        "floor": 1098,
+        "lastSalePrice": 917,
+        "supply": 420
+      },
+      "Winter Guardian": {
+        "collection": "collectibles",
+        "floor": 1265,
+        "lastSalePrice": 1102,
+        "supply": 325
+      },
+      "Wood Nymph Wendy": {
+        "collection": "collectibles",
+        "floor": 1313,
+        "lastSalePrice": 1320,
+        "supply": 1000
+      },
+      "Spring Guardian": {
+        "collection": "collectibles",
+        "floor": 1330,
+        "lastSalePrice": 1375,
+        "supply": 325
+      },
+      "Summer Guardian": {
+        "collection": "collectibles",
+        "floor": 1368,
+        "lastSalePrice": 1145,
+        "supply": 324
+      },
+      "Lemon Tea Bath": {
+        "collection": "collectibles",
+        "floor": 1369,
+        "lastSalePrice": 954,
+        "supply": 300
+      },
+      "Camel": {
+        "collection": "collectibles",
+        "floor": 1486,
+        "lastSalePrice": 1321,
+        "supply": 562
+      },
+      "Golden Cauliflower": {
+        "collection": "collectibles",
+        "floor": 1550,
+        "lastSalePrice": 1051,
+        "supply": 114
+      },
+      "Tomato Bombard": {
+        "collection": "collectibles",
+        "floor": 1576.9999,
+        "lastSalePrice": 1200,
+        "supply": 216
+      },
+      "Rainbow Artist Bear": {
+        "collection": "collectibles",
+        "floor": 1800,
+        "lastSalePrice": 333,
+        "supply": 24
+      },
+      "Jurassic Droplet": {
+        "collection": "collectibles",
+        "floor": 1950,
+        "lastSalePrice": 318,
+        "supply": 35
+      },
+      "Queen Bee": {
+        "collection": "collectibles",
+        "floor": 2299,
+        "lastSalePrice": 1820,
+        "supply": 215
+      },
+      "Deep Sea Slug": {
+        "collection": "collectibles",
+        "floor": 2411,
+        "lastSalePrice": 957,
+        "supply": 81
+      },
+      "Apprentice Beaver": {
+        "collection": "collectibles",
+        "floor": 2448,
+        "lastSalePrice": 2349,
+        "supply": 2069
+      },
+      "Walrus": {
+        "collection": "collectibles",
+        "floor": 2475,
+        "lastSalePrice": 1425,
+        "supply": 230
+      },
+      "Groovy Gramophone": {
+        "collection": "collectibles",
+        "floor": 2545,
+        "lastSalePrice": 1952,
+        "supply": 310
+      },
+      "Chicken Coop": {
+        "collection": "collectibles",
+        "floor": 2737,
+        "lastSalePrice": 2700,
+        "supply": 1015
+      },
+      "Magma Stone": {
+        "collection": "collectibles",
+        "floor": 2795,
+        "lastSalePrice": 2189,
+        "supply": 262
+      },
+      "Barn Blueprint": {
+        "collection": "collectibles",
+        "floor": 2998,
+        "lastSalePrice": 2500,
+        "supply": 500
+      },
+      "Farm Dog": {
+        "collection": "collectibles",
+        "floor": 2999,
+        "lastSalePrice": 2130,
+        "supply": 410
+      },
+      "Crab House": {
+        "collection": "collectibles",
+        "floor": 3500,
+        "lastSalePrice": 2831,
+        "supply": 110
+      },
+      "Iron Idol": {
+        "collection": "collectibles",
+        "floor": 3798,
+        "lastSalePrice": 3700,
+        "supply": 200
+      },
+      "Hoot": {
+        "collection": "collectibles",
+        "floor": 4200,
+        "lastSalePrice": 3696,
+        "supply": 100
+      },
+      "Royal Crab Pot": {
+        "collection": "collectibles",
+        "floor": 4893,
+        "lastSalePrice": 3100,
+        "supply": 80
+      },
+      "Obsidian Turtle": {
+        "collection": "collectibles",
+        "floor": 5896,
+        "lastSalePrice": 4352,
+        "supply": 205
+      },
+      "Emerald Turtle": {
+        "collection": "collectibles",
+        "floor": 7729,
+        "lastSalePrice": 5500,
+        "supply": 100
+      },
+      "Farm Cat": {
+        "collection": "collectibles",
+        "floor": 8100,
+        "lastSalePrice": 2700,
+        "supply": 76
+      },
+      "Golden Sheep": {
+        "collection": "collectibles",
+        "floor": 8655,
+        "lastSalePrice": 8659,
+        "supply": 275
+      },
+      "Turbo Sprout": {
+        "collection": "collectibles",
+        "floor": 10000,
+        "lastSalePrice": 6400,
+        "supply": 155
+      },
+      "Gold Egg": {
+        "collection": "collectibles",
+        "floor": 10985,
+        "lastSalePrice": 6800,
+        "supply": 300
+      },
+      "Quarry": {
+        "collection": "collectibles",
+        "floor": 11554,
+        "lastSalePrice": 10000,
+        "supply": 205
+      },
+      "Kuebiko": {
+        "collection": "collectibles",
+        "floor": 12000,
+        "lastSalePrice": 9289,
+        "supply": 209
+      },
+      "Pharaoh Gnome": {
+        "collection": "collectibles",
+        "floor": 14000,
+        "lastSalePrice": 11167,
+        "supply": 55
+      },
+      "Foreman Beaver": {
+        "collection": "collectibles",
+        "floor": 24989,
+        "lastSalePrice": 23880,
+        "supply": 307
+      },
+      "Grinx's Hammer": {
+        "collection": "collectibles",
+        "floor": 60000,
+        "lastSalePrice": 50000,
+        "supply": 50
+      },
+      "Golden Cow": {
+        "collection": "collectibles",
+        "floor": 60000,
+        "lastSalePrice": 65000,
+        "supply": 50
+      },
+      "Christmas Tree": {
+        "collection": "collectibles",
+        "floor": 88000,
+        "lastSalePrice": 55555,
+        "supply": 46
+      },
+      "Battlecry Drum": {
+        "collection": "collectibles",
+        "floor": 0,
+        "lastSalePrice": 1,
+        "supply": 1
+      },
+      "Golden Gallant": {
+        "collection": "collectibles",
+        "floor": 0,
+        "lastSalePrice": 0,
+        "supply": 0
+      },
+      "Golden Guardian": {
+        "collection": "collectibles",
+        "floor": 0,
+        "lastSalePrice": 0,
+        "supply": 0
+      },
+      "Silver Stallion": {
+        "collection": "collectibles",
+        "floor": 0,
+        "lastSalePrice": 0,
+        "supply": 0
+      },
+      "Blue Rose Dress": {
+        "collection": "wearables",
+        "floor": 0.07,
+        "lastSalePrice": 0.0055,
+        "supply": 15600
+      },
+      "Clam Shell Hat": {
+        "collection": "wearables",
+        "floor": 0.0898,
+        "lastSalePrice": 0.005,
+        "supply": 15182
+      },
+      "2026 Tiara": {
+        "collection": "wearables",
+        "floor": 0.1199,
+        "lastSalePrice": 0.0112,
+        "supply": 6335
+      },
+      "Spa Hat": {
+        "collection": "wearables",
+        "floor": 0.12,
+        "lastSalePrice": 0.0022,
+        "supply": 8018
+      },
+      "Fairy Sandals": {
+        "collection": "wearables",
+        "floor": 0.12,
+        "lastSalePrice": 0.149,
+        "supply": 8906
+      },
+      "Fish Hook Hat": {
+        "collection": "wearables",
+        "floor": 0.149,
+        "lastSalePrice": 0.15,
+        "supply": 15781
+      },
+      "Garbage Bin Hat": {
+        "collection": "wearables",
+        "floor": 0.1597,
+        "lastSalePrice": 0.158,
+        "supply": 5324
+      },
+      "Embersteel Suit": {
+        "collection": "wearables",
+        "floor": 0.177,
+        "lastSalePrice": 0.176,
+        "supply": 10461
+      },
+      "Cowgirl Skirt": {
+        "collection": "wearables",
+        "floor": 0.19,
+        "lastSalePrice": 0.045,
+        "supply": 6109
+      },
+      "New Years Tiara": {
+        "collection": "wearables",
+        "floor": 0.19,
+        "lastSalePrice": 0.15,
+        "supply": 7262
+      },
+      "Amberfall Suit": {
+        "collection": "wearables",
+        "floor": 0.1988,
+        "lastSalePrice": 0.18,
+        "supply": 5849
+      },
+      "Striped Red Shirt": {
+        "collection": "wearables",
+        "floor": 0.2,
+        "lastSalePrice": 0.19,
+        "supply": 10114
+      },
+      "Acorn Hat": {
+        "collection": "wearables",
+        "floor": 0.24,
+        "lastSalePrice": 0.2399,
+        "supply": 3981
+      },
+      "Lucky Red Hat": {
+        "collection": "wearables",
+        "floor": 0.25,
+        "lastSalePrice": 0.29,
+        "supply": 12336
+      },
+      "Flower Mask": {
+        "collection": "wearables",
+        "floor": 0.26,
+        "lastSalePrice": 0.25,
+        "supply": 4665
+      },
+      "Fish Hook Waders": {
+        "collection": "wearables",
+        "floor": 0.2998,
+        "lastSalePrice": 0.05,
+        "supply": 2989
+      },
+      "Pet Specialist Hat": {
+        "collection": "wearables",
+        "floor": 0.2999,
+        "lastSalePrice": 0.023,
+        "supply": 4274
+      },
+      "Pet Specialist Pants": {
+        "collection": "wearables",
+        "floor": 0.31,
+        "lastSalePrice": 0.0111,
+        "supply": 2617
+      },
+      "Fish Hook Vest": {
+        "collection": "wearables",
+        "floor": 0.3985,
+        "lastSalePrice": 0.0261,
+        "supply": 2052
+      },
+      "Locust Onesie": {
+        "collection": "wearables",
+        "floor": 0.3995,
+        "lastSalePrice": 0.39,
+        "supply": 9416
+      },
+      "Bloomwarden Suit": {
+        "collection": "wearables",
+        "floor": 0.3998,
+        "lastSalePrice": 0.38,
+        "supply": 2515
+      },
+      "Unicorn Horn": {
+        "collection": "wearables",
+        "floor": 0.3999,
+        "lastSalePrice": 0.2,
+        "supply": 4261
+      },
+      "Gingerbread Onesie": {
+        "collection": "wearables",
+        "floor": 0.46,
+        "lastSalePrice": 0.4695,
+        "supply": 12812
+      },
+      "Soybean Onesie": {
+        "collection": "wearables",
+        "floor": 0.4897,
+        "lastSalePrice": 0.4897,
+        "supply": 6553
+      },
+      "Love Charm Shirt": {
+        "collection": "wearables",
+        "floor": 0.55,
+        "lastSalePrice": 0.2,
+        "supply": 2143
+      },
+      "Love Heart Onesie": {
+        "collection": "wearables",
+        "floor": 0.5593,
+        "lastSalePrice": 0.0667,
+        "supply": 5013
+      },
+      "Orange Monarch Shirt": {
+        "collection": "wearables",
+        "floor": 0.6,
+        "lastSalePrice": 0.11,
+        "supply": 2921
+      },
+      "Tiki Pants": {
+        "collection": "wearables",
+        "floor": 0.6,
+        "lastSalePrice": 0.22,
+        "supply": 1350
+      },
+      "Painter's Cap": {
+        "collection": "wearables",
+        "floor": 0.65,
+        "lastSalePrice": 0.11,
+        "supply": 2533
+      },
+      "Lucky Red Suit": {
+        "collection": "wearables",
+        "floor": 0.7,
+        "lastSalePrice": 0.98,
+        "supply": 1710
+      },
+      "Elf Suit": {
+        "collection": "wearables",
+        "floor": 0.74,
+        "lastSalePrice": 0.739,
+        "supply": 4233
+      },
+      "Spa Slippers": {
+        "collection": "wearables",
+        "floor": 0.8,
+        "lastSalePrice": 0.9499,
+        "supply": 1620
+      },
+      "Pet Specialist Shirt": {
+        "collection": "wearables",
+        "floor": 0.9,
+        "lastSalePrice": 0.42,
+        "supply": 796
+      },
+      "Reel Fishing Vest": {
+        "collection": "wearables",
+        "floor": 0.9499,
+        "lastSalePrice": 0.94,
+        "supply": 1523
+      },
+      "Spa Robe": {
+        "collection": "wearables",
+        "floor": 0.9794,
+        "lastSalePrice": 0.9798,
+        "supply": 2534
+      },
+      "Recycle Shirt": {
+        "collection": "wearables",
+        "floor": 0.988,
+        "lastSalePrice": 0.06,
+        "supply": 924
+      },
+      "Santa Beard": {
+        "collection": "wearables",
+        "floor": 1,
+        "lastSalePrice": 0.9499,
+        "supply": 17405
+      },
+      "Reindeer Suit": {
+        "collection": "wearables",
+        "floor": 1,
+        "lastSalePrice": 1,
+        "supply": 9541
+      },
+      "Orange Monarch Dress": {
+        "collection": "wearables",
+        "floor": 1.0493,
+        "lastSalePrice": 0.2224,
+        "supply": 2593
+      },
+      "Cowboy Hat": {
+        "collection": "wearables",
+        "floor": 1.0989,
+        "lastSalePrice": 0.2026,
+        "supply": 2977
+      },
+      "Cowboy Shirt": {
+        "collection": "wearables",
+        "floor": 1.0999,
+        "lastSalePrice": 0.0556,
+        "supply": 1323
+      },
+      "Fox Hat": {
+        "collection": "wearables",
+        "floor": 1.1,
+        "lastSalePrice": 0.2,
+        "supply": 12646
+      },
+      "Love's Topper": {
+        "collection": "wearables",
+        "floor": 1.11,
+        "lastSalePrice": 1.1099,
+        "supply": 2030
+      },
+      "Pharaoh Headdress": {
+        "collection": "wearables",
+        "floor": 1.1999,
+        "lastSalePrice": 0.4223,
+        "supply": 3142
+      },
+      "Glacierguard Suit": {
+        "collection": "wearables",
+        "floor": 1.2899,
+        "lastSalePrice": 0.5001,
+        "supply": 1817
+      },
+      "Desert Camel Background": {
+        "collection": "wearables",
+        "floor": 1.3,
+        "lastSalePrice": 1.3,
+        "supply": 2377
+      },
+      "Blue Monarch Shirt": {
+        "collection": "wearables",
+        "floor": 1.4,
+        "lastSalePrice": 1.35,
+        "supply": 1303
+      },
+      "Mushroom Sweater": {
+        "collection": "wearables",
+        "floor": 1.44,
+        "lastSalePrice": 1.45,
+        "supply": 1158
+      },
+      "Cowboy Trouser": {
+        "collection": "wearables",
+        "floor": 1.86,
+        "lastSalePrice": 0.5,
+        "supply": 769
+      },
+      "Festival of Colors Background": {
+        "collection": "wearables",
+        "floor": 1.9,
+        "lastSalePrice": 0.4,
+        "supply": 2709
+      },
+      "Frost Sword": {
+        "collection": "wearables",
+        "floor": 1.9,
+        "lastSalePrice": 1.89,
+        "supply": 1129
+      },
+      "Kama": {
+        "collection": "wearables",
+        "floor": 1.9835,
+        "lastSalePrice": 1.9849,
+        "supply": 2315
+      },
+      "Chef Hat": {
+        "collection": "wearables",
+        "floor": 2,
+        "lastSalePrice": 1,
+        "supply": 5452
+      },
+      "China Town Background": {
+        "collection": "wearables",
+        "floor": 2,
+        "lastSalePrice": 1,
+        "supply": 8869
+      },
+      "Straw Hat": {
+        "collection": "wearables",
+        "floor": 2,
+        "lastSalePrice": 1.39,
+        "supply": 1307
+      },
+      "Wellies": {
+        "collection": "wearables",
+        "floor": 2,
+        "lastSalePrice": 1.9999,
+        "supply": 397
+      },
+      "Cupid Hair": {
+        "collection": "wearables",
+        "floor": 2,
+        "lastSalePrice": 2,
+        "supply": 6937
+      },
+      "Cupid Sandals": {
+        "collection": "wearables",
+        "floor": 2,
+        "lastSalePrice": 2,
+        "supply": 1399
+      },
+      "Bunny Onesie": {
+        "collection": "wearables",
+        "floor": 2,
+        "lastSalePrice": 2,
+        "supply": 9569
+      },
+      "Raccoon Onesie": {
+        "collection": "wearables",
+        "floor": 2,
+        "lastSalePrice": 2,
+        "supply": 3130
+      },
+      "Pumpkin Shirt": {
+        "collection": "wearables",
+        "floor": 2.1,
+        "lastSalePrice": 2,
+        "supply": 1526
+      },
+      "Cool Glasses": {
+        "collection": "wearables",
+        "floor": 2.2,
+        "lastSalePrice": 2.2799,
+        "supply": 1198
+      },
+      "Witch's Broom": {
+        "collection": "wearables",
+        "floor": 2.25,
+        "lastSalePrice": 2.249,
+        "supply": 1072
+      },
+      "Parsnip Horns": {
+        "collection": "wearables",
+        "floor": 2.299,
+        "lastSalePrice": 0.4,
+        "supply": 826
+      },
+      "Valoria Wreath": {
+        "collection": "wearables",
+        "floor": 2.3,
+        "lastSalePrice": 2,
+        "supply": 998
+      },
+      "Valentine's Field Background": {
+        "collection": "wearables",
+        "floor": 2.3,
+        "lastSalePrice": 2.29,
+        "supply": 2028
+      },
+      "Walrus Onesie": {
+        "collection": "wearables",
+        "floor": 2.3986,
+        "lastSalePrice": 2.3986,
+        "supply": 13489
+      },
+      "Beekeeper Suit": {
+        "collection": "wearables",
+        "floor": 2.49,
+        "lastSalePrice": 0.701,
+        "supply": 941
+      },
+      "Santa Suit": {
+        "collection": "wearables",
+        "floor": 2.7999,
+        "lastSalePrice": 2.7998,
+        "supply": 4201
+      },
+      "Crown": {
+        "collection": "wearables",
+        "floor": 2.8989,
+        "lastSalePrice": 1.234,
+        "supply": 729
+      },
+      "Ankh Shirt": {
+        "collection": "wearables",
+        "floor": 2.8999,
+        "lastSalePrice": 0.55,
+        "supply": 579
+      },
+      "Explorer Shorts": {
+        "collection": "wearables",
+        "floor": 2.8999,
+        "lastSalePrice": 1.5001,
+        "supply": 334
+      },
+      "Blue Monarch Dress": {
+        "collection": "wearables",
+        "floor": 2.9499,
+        "lastSalePrice": 0.6,
+        "supply": 1050
+      },
+      "Reindeer Antlers": {
+        "collection": "wearables",
+        "floor": 3,
+        "lastSalePrice": 2,
+        "supply": 2648
+      },
+      "Cupid Dress": {
+        "collection": "wearables",
+        "floor": 3,
+        "lastSalePrice": 2,
+        "supply": 3287
+      },
+      "St Patricks Hat": {
+        "collection": "wearables",
+        "floor": 3,
+        "lastSalePrice": 2,
+        "supply": 791
+      },
+      "Candy Cane": {
+        "collection": "wearables",
+        "floor": 3,
+        "lastSalePrice": 3,
+        "supply": 853
+      },
+      "Explorer Shirt": {
+        "collection": "wearables",
+        "floor": 3.3,
+        "lastSalePrice": 1.6,
+        "supply": 363
+      },
+      "Full Bloom Shirt": {
+        "collection": "wearables",
+        "floor": 3.49,
+        "lastSalePrice": 1.4,
+        "supply": 525
+      },
+      "Explorer Hat": {
+        "collection": "wearables",
+        "floor": 3.5,
+        "lastSalePrice": 0.5,
+        "supply": 368
+      },
+      "Amber Amulet": {
+        "collection": "wearables",
+        "floor": 3.7,
+        "lastSalePrice": 1,
+        "supply": 639
+      },
+      "Bunny Pants": {
+        "collection": "wearables",
+        "floor": 3.777,
+        "lastSalePrice": 1,
+        "supply": 735
+      },
+      "Shrimp Onesie": {
+        "collection": "wearables",
+        "floor": 3.8984,
+        "lastSalePrice": 3.8983,
+        "supply": 13688
+      },
+      "Witching Wardrobe": {
+        "collection": "wearables",
+        "floor": 3.8999,
+        "lastSalePrice": 3.97,
+        "supply": 1206
+      },
+      "Moonseeker Hand Puppet": {
+        "collection": "wearables",
+        "floor": 3.9898,
+        "lastSalePrice": 1.0001,
+        "supply": 679
+      },
+      "Water Gourd": {
+        "collection": "wearables",
+        "floor": 3.998,
+        "lastSalePrice": 3.7,
+        "supply": 337
+      },
+      "Sleeping Otter": {
+        "collection": "wearables",
+        "floor": 4,
+        "lastSalePrice": 4,
+        "supply": 4998
+      },
+      "Red Pepper Onesie": {
+        "collection": "wearables",
+        "floor": 4.3797,
+        "lastSalePrice": 4.3,
+        "supply": 16489
+      },
+      "Gardening Overalls": {
+        "collection": "wearables",
+        "floor": 4.3999,
+        "lastSalePrice": 1.5,
+        "supply": 246
+      },
+      "Tiki Mask": {
+        "collection": "wearables",
+        "floor": 4.69,
+        "lastSalePrice": 4.7,
+        "supply": 564
+      },
+      "Ox Costume": {
+        "collection": "wearables",
+        "floor": 4.8,
+        "lastSalePrice": 4.8,
+        "supply": 440
+      },
+      "Ugly Christmas Sweater": {
+        "collection": "wearables",
+        "floor": 4.9,
+        "lastSalePrice": 3.3,
+        "supply": 4001
+      },
+      "Feather Hat": {
+        "collection": "wearables",
+        "floor": 5,
+        "lastSalePrice": 1,
+        "supply": 500
+      },
+      "Frizzy Bob Cut": {
+        "collection": "wearables",
+        "floor": 5,
+        "lastSalePrice": 1.0022,
+        "supply": 781
+      },
+      "Warrior Shirt": {
+        "collection": "wearables",
+        "floor": 5,
+        "lastSalePrice": 2,
+        "supply": 527
+      },
+      "Ancient Goblin Sword": {
+        "collection": "wearables",
+        "floor": 5,
+        "lastSalePrice": 2,
+        "supply": 1399
+      },
+      "Peasant Skirt": {
+        "collection": "wearables",
+        "floor": 5,
+        "lastSalePrice": 4,
+        "supply": 179
+      },
+      "Lion Dance Mask": {
+        "collection": "wearables",
+        "floor": 5,
+        "lastSalePrice": 5,
+        "supply": 3916
+      },
+      "Earn Alliance Sombrero": {
+        "collection": "wearables",
+        "floor": 5.32,
+        "lastSalePrice": 5,
+        "supply": 3002
+      },
+      "Adventurer's Suit": {
+        "collection": "wearables",
+        "floor": 5.4,
+        "lastSalePrice": 1.2489,
+        "supply": 489
+      },
+      "Queen Bee Crown": {
+        "collection": "wearables",
+        "floor": 5.6,
+        "lastSalePrice": 2.2,
+        "supply": 364
+      },
+      "Rock Hammer": {
+        "collection": "wearables",
+        "floor": 5.75,
+        "lastSalePrice": 5.7499,
+        "supply": 396
+      },
+      "Fish Pro Vest": {
+        "collection": "wearables",
+        "floor": 5.94,
+        "lastSalePrice": 2.7,
+        "supply": 213
+      },
+      "Summer Top": {
+        "collection": "wearables",
+        "floor": 6,
+        "lastSalePrice": 2,
+        "supply": 200
+      },
+      "Shepherd Staff": {
+        "collection": "wearables",
+        "floor": 6,
+        "lastSalePrice": 6,
+        "supply": 444
+      },
+      "SFL Office Background": {
+        "collection": "wearables",
+        "floor": 6,
+        "lastSalePrice": 8,
+        "supply": 656
+      },
+      "Skull Shirt": {
+        "collection": "wearables",
+        "floor": 6.4,
+        "lastSalePrice": 6.4,
+        "supply": 482
+      },
+      "Jack O'Sweets": {
+        "collection": "wearables",
+        "floor": 7,
+        "lastSalePrice": 1.523,
+        "supply": 327
+      },
+      "Christmas Background": {
+        "collection": "wearables",
+        "floor": 7,
+        "lastSalePrice": 6,
+        "supply": 493
+      },
+      "404 Chic Boots": {
+        "collection": "wearables",
+        "floor": 7.6795,
+        "lastSalePrice": 2,
+        "supply": 308
+      },
+      "Comfy Xmas Pants": {
+        "collection": "wearables",
+        "floor": 7.699,
+        "lastSalePrice": 0.5105,
+        "supply": 232
+      },
+      "Adventurer's Torch": {
+        "collection": "wearables",
+        "floor": 7.9,
+        "lastSalePrice": 7.8999,
+        "supply": 488
+      },
+      "Neon Noiz Shoes": {
+        "collection": "wearables",
+        "floor": 7.93,
+        "lastSalePrice": 5,
+        "supply": 246
+      },
+      "Infernal Horns": {
+        "collection": "wearables",
+        "floor": 8,
+        "lastSalePrice": 1,
+        "supply": 514
+      },
+      "Warrior Helmet": {
+        "collection": "wearables",
+        "floor": 8,
+        "lastSalePrice": 3,
+        "supply": 515
+      },
+      "Pirate Leather Polo": {
+        "collection": "wearables",
+        "floor": 8,
+        "lastSalePrice": 3,
+        "supply": 158
+      },
+      "Ancient War Hammer": {
+        "collection": "wearables",
+        "floor": 8,
+        "lastSalePrice": 6,
+        "supply": 1114
+      },
+      "Admin Fools Tools": {
+        "collection": "wearables",
+        "floor": 8.8998,
+        "lastSalePrice": 10,
+        "supply": 179
+      },
+      "Comfy Xmas Sweater": {
+        "collection": "wearables",
+        "floor": 8.999,
+        "lastSalePrice": 2,
+        "supply": 262
+      },
+      "Sky Island Background": {
+        "collection": "wearables",
+        "floor": 9,
+        "lastSalePrice": 2,
+        "supply": 598
+      },
+      "Bunny Mask": {
+        "collection": "wearables",
+        "floor": 9.4,
+        "lastSalePrice": 8,
+        "supply": 493
+      },
+      "Research Uniform": {
+        "collection": "wearables",
+        "floor": 9.5,
+        "lastSalePrice": 3.741,
+        "supply": 310
+      },
+      "Paint Splattered Overalls": {
+        "collection": "wearables",
+        "floor": 9.8,
+        "lastSalePrice": 11,
+        "supply": 198
+      },
+      "Project Dignity Hoodie": {
+        "collection": "wearables",
+        "floor": 9.9797,
+        "lastSalePrice": 5,
+        "supply": 1101
+      },
+      "Paint Splattered Hair": {
+        "collection": "wearables",
+        "floor": 9.9999,
+        "lastSalePrice": 2,
+        "supply": 335
+      },
+      "Crumple Crown": {
+        "collection": "wearables",
+        "floor": 10,
+        "lastSalePrice": 2,
+        "supply": 375
+      },
+      "Desert Background": {
+        "collection": "wearables",
+        "floor": 10,
+        "lastSalePrice": 9,
+        "supply": 315
+      },
+      "Two-toned Layered": {
+        "collection": "wearables",
+        "floor": 10.88,
+        "lastSalePrice": 10.7,
+        "supply": 372
+      },
+      "Cemetery Background": {
+        "collection": "wearables",
+        "floor": 11,
+        "lastSalePrice": 6,
+        "supply": 1607
+      },
+      "Santa Hat": {
+        "collection": "wearables",
+        "floor": 11,
+        "lastSalePrice": 10,
+        "supply": 2904
+      },
+      "Infected Potion": {
+        "collection": "wearables",
+        "floor": 11,
+        "lastSalePrice": 10,
+        "supply": 900
+      },
+      "Daisy Tee": {
+        "collection": "wearables",
+        "floor": 13,
+        "lastSalePrice": 2,
+        "supply": 250
+      },
+      "Sweet Devil Horns": {
+        "collection": "wearables",
+        "floor": 13.2099,
+        "lastSalePrice": 6,
+        "supply": 361
+      },
+      "Tofu Mask": {
+        "collection": "wearables",
+        "floor": 13.9749,
+        "lastSalePrice": 9.2003,
+        "supply": 6376
+      },
+      "Trick and Treat": {
+        "collection": "wearables",
+        "floor": 14.8999,
+        "lastSalePrice": 6,
+        "supply": 218
+      },
+      "404 Chic Skirt": {
+        "collection": "wearables",
+        "floor": 14.9999,
+        "lastSalePrice": 14.95,
+        "supply": 170
+      },
+      "Mushroom Shield": {
+        "collection": "wearables",
+        "floor": 15,
+        "lastSalePrice": 5.55,
+        "supply": 326
+      },
+      "Propeller Hat": {
+        "collection": "wearables",
+        "floor": 15,
+        "lastSalePrice": 15,
+        "supply": 150
+      },
+      "Blacksmith Hair": {
+        "collection": "wearables",
+        "floor": 15,
+        "lastSalePrice": 18,
+        "supply": 384
+      },
+      "Polkastarter Shirt": {
+        "collection": "wearables",
+        "floor": 15,
+        "lastSalePrice": 27,
+        "supply": 505
+      },
+      "Cookie Shield": {
+        "collection": "wearables",
+        "floor": 15.4997,
+        "lastSalePrice": 4,
+        "supply": 358
+      },
+      "Elf Potion": {
+        "collection": "wearables",
+        "floor": 15.7,
+        "lastSalePrice": 3.8,
+        "supply": 551
+      },
+      "Handheld Bunny": {
+        "collection": "wearables",
+        "floor": 16,
+        "lastSalePrice": 3.5,
+        "supply": 287
+      },
+      "Warrior Pants": {
+        "collection": "wearables",
+        "floor": 16,
+        "lastSalePrice": 5,
+        "supply": 527
+      },
+      "Frank Onesie": {
+        "collection": "wearables",
+        "floor": 16,
+        "lastSalePrice": 6.3003,
+        "supply": 290
+      },
+      "Dawn Lamp": {
+        "collection": "wearables",
+        "floor": 16,
+        "lastSalePrice": 10,
+        "supply": 131
+      },
+      "Halloween Deathscythe": {
+        "collection": "wearables",
+        "floor": 16.48,
+        "lastSalePrice": 5.1003,
+        "supply": 247
+      },
+      "Underworld Stimpack": {
+        "collection": "wearables",
+        "floor": 16.9998,
+        "lastSalePrice": 6,
+        "supply": 288
+      },
+      "Elf Hat": {
+        "collection": "wearables",
+        "floor": 17,
+        "lastSalePrice": 7,
+        "supply": 288
+      },
+      "Reindeer Mask": {
+        "collection": "wearables",
+        "floor": 17,
+        "lastSalePrice": 8.5,
+        "supply": 258
+      },
+      "Eggplant Onesie": {
+        "collection": "wearables",
+        "floor": 17,
+        "lastSalePrice": 17,
+        "supply": 5149
+      },
+      "Fishing Spear": {
+        "collection": "wearables",
+        "floor": 17.7589,
+        "lastSalePrice": 2.777,
+        "supply": 161
+      },
+      "Turd Topper": {
+        "collection": "wearables",
+        "floor": 17.7999,
+        "lastSalePrice": 11,
+        "supply": 12931
+      },
+      "Pale Potion": {
+        "collection": "wearables",
+        "floor": 17.9999,
+        "lastSalePrice": 17.9999,
+        "supply": 449
+      },
+      "Luscious Hair": {
+        "collection": "wearables",
+        "floor": 18,
+        "lastSalePrice": 1,
+        "supply": 251
+      },
+      "Carrot Pitchfork": {
+        "collection": "wearables",
+        "floor": 18,
+        "lastSalePrice": 3,
+        "supply": 248
+      },
+      "Neon Noiz Pants": {
+        "collection": "wearables",
+        "floor": 18.95,
+        "lastSalePrice": 18.94,
+        "supply": 181
+      },
+      "Maiden Top": {
+        "collection": "wearables",
+        "floor": 19,
+        "lastSalePrice": 4,
+        "supply": 159
+      },
+      "Seaside Tank Top": {
+        "collection": "wearables",
+        "floor": 19,
+        "lastSalePrice": 5,
+        "supply": 137
+      },
+      "Bumpkin Puppet": {
+        "collection": "wearables",
+        "floor": 19,
+        "lastSalePrice": 10,
+        "supply": 95
+      },
+      "Pirate Pants": {
+        "collection": "wearables",
+        "floor": 19,
+        "lastSalePrice": 14,
+        "supply": 257
+      },
+      "Paint Splattered Shirt": {
+        "collection": "wearables",
+        "floor": 19.5,
+        "lastSalePrice": 12,
+        "supply": 220
+      },
+      "Pumpkin Head": {
+        "collection": "wearables",
+        "floor": 19.9984,
+        "lastSalePrice": 23.9,
+        "supply": 254
+      },
+      "Aether Specs": {
+        "collection": "wearables",
+        "floor": 20,
+        "lastSalePrice": 20,
+        "supply": 188
+      },
+      "Faulty Barrier Background": {
+        "collection": "wearables",
+        "floor": 20.9999,
+        "lastSalePrice": 20,
+        "supply": 128
+      },
+      "Paint Spray Can": {
+        "collection": "wearables",
+        "floor": 22,
+        "lastSalePrice": 19,
+        "supply": 168
+      },
+      "Mushroom Shoes": {
+        "collection": "wearables",
+        "floor": 22.5,
+        "lastSalePrice": 11,
+        "supply": 146
+      },
+      "Goblin Puppet": {
+        "collection": "wearables",
+        "floor": 23,
+        "lastSalePrice": 8,
+        "supply": 159
+      },
+      "White Sheep Onesie": {
+        "collection": "wearables",
+        "floor": 23,
+        "lastSalePrice": 23.99,
+        "supply": 3133
+      },
+      "Love Quiver": {
+        "collection": "wearables",
+        "floor": 24,
+        "lastSalePrice": 5,
+        "supply": 340
+      },
+      "Sweet Devil Dress": {
+        "collection": "wearables",
+        "floor": 24.99,
+        "lastSalePrice": 9,
+        "supply": 188
+      },
+      "Candy Halbred": {
+        "collection": "wearables",
+        "floor": 24.999,
+        "lastSalePrice": 4,
+        "supply": 175
+      },
+      "Easter Apron": {
+        "collection": "wearables",
+        "floor": 25,
+        "lastSalePrice": 10.1,
+        "supply": 109
+      },
+      "Architect Ruler": {
+        "collection": "wearables",
+        "floor": 26.3926,
+        "lastSalePrice": 26.3925,
+        "supply": 2383
+      },
+      "Ladybug Suit": {
+        "collection": "wearables",
+        "floor": 27,
+        "lastSalePrice": 21.02,
+        "supply": 921
+      },
+      "Pineapple Shirt": {
+        "collection": "wearables",
+        "floor": 28,
+        "lastSalePrice": 7,
+        "supply": 389
+      },
+      "Stockeye Salmon Onesie": {
+        "collection": "wearables",
+        "floor": 28,
+        "lastSalePrice": 13,
+        "supply": 162
+      },
+      "Sunflower Amulet": {
+        "collection": "wearables",
+        "floor": 28,
+        "lastSalePrice": 27,
+        "supply": 5001
+      },
+      "Banana Onesie": {
+        "collection": "wearables",
+        "floor": 29.9887,
+        "lastSalePrice": 25.9221,
+        "supply": 3133
+      },
+      "Royal Robe": {
+        "collection": "wearables",
+        "floor": 29.9995,
+        "lastSalePrice": 13,
+        "supply": 214
+      },
+      "Imp Costume": {
+        "collection": "wearables",
+        "floor": 29.9999,
+        "lastSalePrice": 11.1,
+        "supply": 154
+      },
+      "Crimstone Pants": {
+        "collection": "wearables",
+        "floor": 30,
+        "lastSalePrice": 39,
+        "supply": 95
+      },
+      "Moonseeker Potion": {
+        "collection": "wearables",
+        "floor": 32,
+        "lastSalePrice": 32,
+        "supply": 275
+      },
+      "Bumpkin Boots": {
+        "collection": "wearables",
+        "floor": 33,
+        "lastSalePrice": 3,
+        "supply": 121
+      },
+      "Fire Hair": {
+        "collection": "wearables",
+        "floor": 34,
+        "lastSalePrice": 8,
+        "supply": 638
+      },
+      "Crab Claw": {
+        "collection": "wearables",
+        "floor": 34,
+        "lastSalePrice": 10,
+        "supply": 100
+      },
+      "Carrot Amulet": {
+        "collection": "wearables",
+        "floor": 34,
+        "lastSalePrice": 30,
+        "supply": 5000
+      },
+      "SFL T-Shirt": {
+        "collection": "wearables",
+        "floor": 35,
+        "lastSalePrice": 4,
+        "supply": 402
+      },
+      "Butterfly Wings": {
+        "collection": "wearables",
+        "floor": 35,
+        "lastSalePrice": 15,
+        "supply": 227
+      },
+      "Snowman Onesie": {
+        "collection": "wearables",
+        "floor": 35,
+        "lastSalePrice": 34,
+        "supply": 186
+      },
+      "Flower Bouquet": {
+        "collection": "wearables",
+        "floor": 36.9999,
+        "lastSalePrice": 4.5,
+        "supply": 100
+      },
+      "Normal Fish Hat": {
+        "collection": "wearables",
+        "floor": 39,
+        "lastSalePrice": 8,
+        "supply": 98
+      },
+      "Olive Royalty Shirt": {
+        "collection": "wearables",
+        "floor": 39,
+        "lastSalePrice": 39.9,
+        "supply": 2046
+      },
+      "Dream Scarf": {
+        "collection": "wearables",
+        "floor": 41.89,
+        "lastSalePrice": 37,
+        "supply": 1158
+      },
+      "Sweet Devil Wings": {
+        "collection": "wearables",
+        "floor": 43,
+        "lastSalePrice": 13.32,
+        "supply": 161
+      },
+      "404 Chic Top": {
+        "collection": "wearables",
+        "floor": 44.9999,
+        "lastSalePrice": 20,
+        "supply": 66
+      },
+      "Cozy Reindeer Onesie": {
+        "collection": "wearables",
+        "floor": 48,
+        "lastSalePrice": 43,
+        "supply": 193
+      },
+      "Corn Onesie": {
+        "collection": "wearables",
+        "floor": 49,
+        "lastSalePrice": 47,
+        "supply": 3184
+      },
+      "Mushroom Hat": {
+        "collection": "wearables",
+        "floor": 49,
+        "lastSalePrice": 48,
+        "supply": 999
+      },
+      "Tiki Armor": {
+        "collection": "wearables",
+        "floor": 50,
+        "lastSalePrice": 9,
+        "supply": 114
+      },
+      "Space Background": {
+        "collection": "wearables",
+        "floor": 50,
+        "lastSalePrice": 30,
+        "supply": 233
+      },
+      "Dawn Breaker Background": {
+        "collection": "wearables",
+        "floor": 50,
+        "lastSalePrice": 52,
+        "supply": 154
+      },
+      "Crow Wings": {
+        "collection": "wearables",
+        "floor": 52.99,
+        "lastSalePrice": 33,
+        "supply": 336
+      },
+      "Koi Fish Hat": {
+        "collection": "wearables",
+        "floor": 53,
+        "lastSalePrice": 10,
+        "supply": 119
+      },
+      "Xmas Top Hat": {
+        "collection": "wearables",
+        "floor": 54,
+        "lastSalePrice": 20,
+        "supply": 130
+      },
+      "Sunburst Potion": {
+        "collection": "wearables",
+        "floor": 54,
+        "lastSalePrice": 23,
+        "supply": 192
+      },
+      "Jail Background": {
+        "collection": "wearables",
+        "floor": 57,
+        "lastSalePrice": 20,
+        "supply": 112
+      },
+      "Chef Apron": {
+        "collection": "wearables",
+        "floor": 61,
+        "lastSalePrice": 61,
+        "supply": 3011
+      },
+      "Bee Suit": {
+        "collection": "wearables",
+        "floor": 63,
+        "lastSalePrice": 59,
+        "supply": 2895
+      },
+      "Crimstone Boots": {
+        "collection": "wearables",
+        "floor": 64,
+        "lastSalePrice": 22,
+        "supply": 173
+      },
+      "Beetroot Amulet": {
+        "collection": "wearables",
+        "floor": 64,
+        "lastSalePrice": 55,
+        "supply": 2999
+      },
+      "Slime Hat": {
+        "collection": "wearables",
+        "floor": 69,
+        "lastSalePrice": 11,
+        "supply": 72
+      },
+      "Shark Onesie": {
+        "collection": "wearables",
+        "floor": 69,
+        "lastSalePrice": 30,
+        "supply": 300
+      },
+      "Mountain View Background": {
+        "collection": "wearables",
+        "floor": 74,
+        "lastSalePrice": 10,
+        "supply": 103
+      },
+      "Saw Fish": {
+        "collection": "wearables",
+        "floor": 74.479,
+        "lastSalePrice": 71,
+        "supply": 2353
+      },
+      "Abyssal Angler Hat": {
+        "collection": "wearables",
+        "floor": 75,
+        "lastSalePrice": 21,
+        "supply": 105
+      },
+      "Harry's Hat": {
+        "collection": "wearables",
+        "floor": 75,
+        "lastSalePrice": 25,
+        "supply": 50
+      },
+      "Wisp Aura": {
+        "collection": "wearables",
+        "floor": 75,
+        "lastSalePrice": 71,
+        "supply": 211
+      },
+      "Neon Noiz Jacket": {
+        "collection": "wearables",
+        "floor": 78.4999,
+        "lastSalePrice": 17.0001,
+        "supply": 75
+      },
+      "Skinning Knife": {
+        "collection": "wearables",
+        "floor": 80,
+        "lastSalePrice": 25,
+        "supply": 57
+      },
+      "Teal Mohawk": {
+        "collection": "wearables",
+        "floor": 85,
+        "lastSalePrice": 25,
+        "supply": 131
+      },
+      "Camel Onesie": {
+        "collection": "wearables",
+        "floor": 85,
+        "lastSalePrice": 84.9999,
+        "supply": 3193
+      },
+      "Slime Wings": {
+        "collection": "wearables",
+        "floor": 86,
+        "lastSalePrice": 34,
+        "supply": 77
+      },
+      "Beehive Staff": {
+        "collection": "wearables",
+        "floor": 87,
+        "lastSalePrice": 10,
+        "supply": 180
+      },
+      "Bee Wings": {
+        "collection": "wearables",
+        "floor": 93,
+        "lastSalePrice": 97.9,
+        "supply": 79
+      },
+      "Fossil Head": {
+        "collection": "wearables",
+        "floor": 97,
+        "lastSalePrice": 25,
+        "supply": 65
+      },
+      "Fishing Pants": {
+        "collection": "wearables",
+        "floor": 99,
+        "lastSalePrice": 5.1,
+        "supply": 42
+      },
+      "Scarab Wings": {
+        "collection": "wearables",
+        "floor": 99,
+        "lastSalePrice": 89,
+        "supply": 90
+      },
+      "Holiday Feast Background": {
+        "collection": "wearables",
+        "floor": 99,
+        "lastSalePrice": 119,
+        "supply": 52
+      },
+      "Fancy Pants": {
+        "collection": "wearables",
+        "floor": 100,
+        "lastSalePrice": 11,
+        "supply": 61
+      },
+      "Crimstone Armor": {
+        "collection": "wearables",
+        "floor": 102.9,
+        "lastSalePrice": 90,
+        "supply": 2835
+      },
+      "Crab Trap": {
+        "collection": "wearables",
+        "floor": 110.97,
+        "lastSalePrice": 111,
+        "supply": 584
+      },
+      "Beekeeper Hat": {
+        "collection": "wearables",
+        "floor": 115,
+        "lastSalePrice": 117,
+        "supply": 2108
+      },
+      "Hawaiian Shirt": {
+        "collection": "wearables",
+        "floor": 118,
+        "lastSalePrice": 1,
+        "supply": 93
+      },
+      "Red Long Hair": {
+        "collection": "wearables",
+        "floor": 118,
+        "lastSalePrice": 117,
+        "supply": 111
+      },
+      "Fire Shirt": {
+        "collection": "wearables",
+        "floor": 130,
+        "lastSalePrice": 10,
+        "supply": 126
+      },
+      "Slime Aura": {
+        "collection": "wearables",
+        "floor": 174,
+        "lastSalePrice": 173,
+        "supply": 86
+      },
+      "Bear Onesie": {
+        "collection": "wearables",
+        "floor": 181,
+        "lastSalePrice": 69,
+        "supply": 71
+      },
+      "Chicken Hat": {
+        "collection": "wearables",
+        "floor": 185,
+        "lastSalePrice": 196,
+        "supply": 44
+      },
+      "Deep Sea Salt Cave Background": {
+        "collection": "wearables",
+        "floor": 189,
+        "lastSalePrice": 170,
+        "supply": 1731
+      },
+      "Banana Amulet": {
+        "collection": "wearables",
+        "floor": 199,
+        "lastSalePrice": 190,
+        "supply": 500
+      },
+      "Cardboard Wings": {
+        "collection": "wearables",
+        "floor": 200,
+        "lastSalePrice": 496,
+        "supply": 44
+      },
+      "Fancy Top": {
+        "collection": "wearables",
+        "floor": 210,
+        "lastSalePrice": 100,
+        "supply": 74
+      },
+      "Broccoli Hat": {
+        "collection": "wearables",
+        "floor": 214,
+        "lastSalePrice": 211,
+        "supply": 350
+      },
+      "Merino Jumper": {
+        "collection": "wearables",
+        "floor": 220,
+        "lastSalePrice": 219,
+        "supply": 445
+      },
+      "Locust King Onesie": {
+        "collection": "wearables",
+        "floor": 225,
+        "lastSalePrice": 43,
+        "supply": 40
+      },
+      "Chicken Suit": {
+        "collection": "wearables",
+        "floor": 246,
+        "lastSalePrice": 235,
+        "supply": 523
+      },
+      "Fresh Catch Vest": {
+        "collection": "wearables",
+        "floor": 270,
+        "lastSalePrice": 7,
+        "supply": 43
+      },
+      "Glacial Plume": {
+        "collection": "wearables",
+        "floor": 289,
+        "lastSalePrice": 200,
+        "supply": 35
+      },
+      "Grape Pants": {
+        "collection": "wearables",
+        "floor": 290,
+        "lastSalePrice": 235,
+        "supply": 587
+      },
+      "Snowman Mask": {
+        "collection": "wearables",
+        "floor": 295,
+        "lastSalePrice": 51,
+        "supply": 32
+      },
+      "Diamond Snow Aura": {
+        "collection": "wearables",
+        "floor": 299,
+        "lastSalePrice": 120,
+        "supply": 65
+      },
+      "Infernal Bumpkin Potion": {
+        "collection": "wearables",
+        "floor": 300,
+        "lastSalePrice": 80,
+        "supply": 66
+      },
+      "Clown Shirt": {
+        "collection": "wearables",
+        "floor": 320,
+        "lastSalePrice": 50,
+        "supply": 46
+      },
+      "Bubble Aura": {
+        "collection": "wearables",
+        "floor": 334,
+        "lastSalePrice": 280,
+        "supply": 833
+      },
+      "Blue Blossom Shirt": {
+        "collection": "wearables",
+        "floor": 350,
+        "lastSalePrice": 20,
+        "supply": 50
+      },
+      "Medic Apron": {
+        "collection": "wearables",
+        "floor": 367,
+        "lastSalePrice": 328,
+        "supply": 200
+      },
+      "Pistol Shrimp": {
+        "collection": "wearables",
+        "floor": 375,
+        "lastSalePrice": 374,
+        "supply": 200
+      },
+      "Corn Silk Hair": {
+        "collection": "wearables",
+        "floor": 430.9999,
+        "lastSalePrice": 438,
+        "supply": 1864
+      },
+      "Rocket Onesie": {
+        "collection": "wearables",
+        "floor": 440,
+        "lastSalePrice": 444,
+        "supply": 20
+      },
+      "Milk Apron": {
+        "collection": "wearables",
+        "floor": 443,
+        "lastSalePrice": 439,
+        "supply": 729
+      },
+      "Parsnip": {
+        "collection": "wearables",
+        "floor": 450,
+        "lastSalePrice": 525,
+        "supply": 152
+      },
+      "Oil Can": {
+        "collection": "wearables",
+        "floor": 468,
+        "lastSalePrice": 377,
+        "supply": 630
+      },
+      "Paw Shield": {
+        "collection": "wearables",
+        "floor": 494,
+        "lastSalePrice": 494,
+        "supply": 255
+      },
+      "Pirate General Coat": {
+        "collection": "wearables",
+        "floor": 495,
+        "lastSalePrice": 20,
+        "supply": 50
+      },
+      "Glitch Aura": {
+        "collection": "wearables",
+        "floor": 495,
+        "lastSalePrice": 150,
+        "supply": 62
+      },
+      "Pirate Scimitar": {
+        "collection": "wearables",
+        "floor": 497,
+        "lastSalePrice": 21,
+        "supply": 50
+      },
+      "Club Polo": {
+        "collection": "wearables",
+        "floor": 499,
+        "lastSalePrice": 35,
+        "supply": 35
+      },
+      "Olive Shield": {
+        "collection": "wearables",
+        "floor": 499,
+        "lastSalePrice": 499,
+        "supply": 529
+      },
+      "Crab Hat": {
+        "collection": "wearables",
+        "floor": 500,
+        "lastSalePrice": 482.5,
+        "supply": 993
+      },
+      "Tiger Onesie": {
+        "collection": "wearables",
+        "floor": 500,
+        "lastSalePrice": 600,
+        "supply": 25
+      },
+      "Sunflower Shield": {
+        "collection": "wearables",
+        "floor": 514,
+        "lastSalePrice": 400,
+        "supply": 68
+      },
+      "Beast Shoes": {
+        "collection": "wearables",
+        "floor": 545,
+        "lastSalePrice": 451,
+        "supply": 280
+      },
+      "Victoria's Apron": {
+        "collection": "wearables",
+        "floor": 650,
+        "lastSalePrice": 525,
+        "supply": 200
+      },
+      "Alchemist Apron": {
+        "collection": "wearables",
+        "floor": 673,
+        "lastSalePrice": 606,
+        "supply": 170
+      },
+      "Non La Hat": {
+        "collection": "wearables",
+        "floor": 688,
+        "lastSalePrice": 622,
+        "supply": 530
+      },
+      "Squirrel Onesie": {
+        "collection": "wearables",
+        "floor": 696,
+        "lastSalePrice": 566,
+        "supply": 450
+      },
+      "Sol & Luna": {
+        "collection": "wearables",
+        "floor": 738,
+        "lastSalePrice": 489,
+        "supply": 175
+      },
+      "Infernal Goblin Potion": {
+        "collection": "wearables",
+        "floor": 800,
+        "lastSalePrice": 222,
+        "supply": 100
+      },
+      "Crimstone Amulet": {
+        "collection": "wearables",
+        "floor": 804,
+        "lastSalePrice": 699,
+        "supply": 529
+      },
+      "Bumpkin Art Competition Merch": {
+        "collection": "wearables",
+        "floor": 999,
+        "lastSalePrice": 11,
+        "supply": 75
+      },
+      "Frozen Heart": {
+        "collection": "wearables",
+        "floor": 1080,
+        "lastSalePrice": 1080,
+        "supply": 300
+      },
+      "Hornet Mask": {
+        "collection": "wearables",
+        "floor": 1099,
+        "lastSalePrice": 620,
+        "supply": 315
+      },
+      "Blossom Ward": {
+        "collection": "wearables",
+        "floor": 1160,
+        "lastSalePrice": 1155,
+        "supply": 300
+      },
+      "Pickaxe Shark": {
+        "collection": "wearables",
+        "floor": 1490,
+        "lastSalePrice": 1382,
+        "supply": 313
+      },
+      "Skull Hat": {
+        "collection": "wearables",
+        "floor": 1499,
+        "lastSalePrice": 2500,
+        "supply": 26
+      },
+      "Lemon Shield": {
+        "collection": "wearables",
+        "floor": 1590,
+        "lastSalePrice": 920,
+        "supply": 265
+      },
+      "Oil Gallon": {
+        "collection": "wearables",
+        "floor": 1616,
+        "lastSalePrice": 1624,
+        "supply": 275
+      },
+      "Training Whistle": {
+        "collection": "wearables",
+        "floor": 1625,
+        "lastSalePrice": 1330,
+        "supply": 350
+      },
+      "Oracle Syringe": {
+        "collection": "wearables",
+        "floor": 1824,
+        "lastSalePrice": 1675,
+        "supply": 249
+      },
+      "Golden Spatula": {
+        "collection": "wearables",
+        "floor": 1879,
+        "lastSalePrice": 1133,
+        "supply": 405
+      },
+      "Squid Hat": {
+        "collection": "wearables",
+        "floor": 1905,
+        "lastSalePrice": 28,
+        "supply": 47
+      },
+      "Rice Shirt": {
+        "collection": "wearables",
+        "floor": 2455,
+        "lastSalePrice": 1896,
+        "supply": 170
+      },
+      "Black Sheep Onesie": {
+        "collection": "wearables",
+        "floor": 2945,
+        "lastSalePrice": 2600,
+        "supply": 270
+      },
+      "Solflare Aegis": {
+        "collection": "wearables",
+        "floor": 3298,
+        "lastSalePrice": 1950,
+        "supply": 150
+      },
+      "Sickle": {
+        "collection": "wearables",
+        "floor": 3330,
+        "lastSalePrice": 2450,
+        "supply": 311
+      },
+      "Flower Crown": {
+        "collection": "wearables",
+        "floor": 3487,
+        "lastSalePrice": 2750,
+        "supply": 105
+      },
+      "Cattlegrim": {
+        "collection": "wearables",
+        "floor": 3550,
+        "lastSalePrice": 4949,
+        "supply": 210
+      },
+      "Dev Wrench": {
+        "collection": "wearables",
+        "floor": 3999,
+        "lastSalePrice": 4599,
+        "supply": 55
+      },
+      "Autumn's Embrace": {
+        "collection": "wearables",
+        "floor": 4500,
+        "lastSalePrice": 4492,
+        "supply": 150
+      },
+      "Obsidian Necklace": {
+        "collection": "wearables",
+        "floor": 4680,
+        "lastSalePrice": 3878,
+        "supply": 205
+      },
+      "Green Amulet": {
+        "collection": "wearables",
+        "floor": 4839,
+        "lastSalePrice": 3900,
+        "supply": 800
+      },
+      "Oil Overalls": {
+        "collection": "wearables",
+        "floor": 5000,
+        "lastSalePrice": 3650,
+        "supply": 115
+      },
+      "Cowbell Necklace": {
+        "collection": "wearables",
+        "floor": 5000,
+        "lastSalePrice": 4500,
+        "supply": 265
+      },
+      "Crimstone Hammer": {
+        "collection": "wearables",
+        "floor": 6700,
+        "lastSalePrice": 4500,
+        "supply": 105
+      },
+      "Infernal Bullwhip": {
+        "collection": "wearables",
+        "floor": 7999,
+        "lastSalePrice": 7700,
+        "supply": 210
+      },
+      "Lava Swimwear": {
+        "collection": "wearables",
+        "floor": 8050,
+        "lastSalePrice": 8049,
+        "supply": 250
+      },
+      "Frog Onesie": {
+        "collection": "wearables",
+        "floor": 10000,
+        "lastSalePrice": 75,
+        "supply": 55
+      },
+      "Luna's Hat": {
+        "collection": "wearables",
+        "floor": 11800,
+        "lastSalePrice": 11877,
+        "supply": 55
+      },
+      "Honeycomb Shield": {
+        "collection": "wearables",
+        "floor": 13000,
+        "lastSalePrice": 2700,
+        "supply": 100
+      },
+      "Pan": {
+        "collection": "wearables",
+        "floor": 14995,
+        "lastSalePrice": 11111,
+        "supply": 60
+      },
+      "Ancient Rod": {
+        "collection": "wearables",
+        "floor": 15000,
+        "lastSalePrice": 8800,
+        "supply": 105
+      },
+      "Ancient Shovel": {
+        "collection": "wearables",
+        "floor": 28000,
+        "lastSalePrice": 16000,
+        "supply": 30
+      },
+      "Infernal Drill": {
+        "collection": "wearables",
+        "floor": 28500,
+        "lastSalePrice": 25000,
+        "supply": 55
+      },
+      "Paw Aura": {
+        "collection": "wearables",
+        "floor": 37798,
+        "lastSalePrice": 18999,
+        "supply": 110
+      },
+      "Crimstone Spikes Hair": {
+        "collection": "wearables",
+        "floor": 40000,
+        "lastSalePrice": 25000,
+        "supply": 80
+      },
+      "Developer Hoodie": {
+        "collection": "wearables",
+        "floor": 42069,
+        "lastSalePrice": 0,
+        "supply": 20
+      },
+      "Devil Wings": {
+        "collection": "wearables",
+        "floor": 59900,
+        "lastSalePrice": 24500,
+        "supply": 25
+      },
+      "Infernal Pitchfork": {
+        "collection": "wearables",
+        "floor": 89000,
+        "lastSalePrice": 70000,
+        "supply": 20
+      },
+      "Angel Wings": {
+        "collection": "wearables",
+        "floor": 99999,
+        "lastSalePrice": 20000,
+        "supply": 25
+      },
+      "Coin Aura": {
+        "collection": "wearables",
+        "floor": 88888888,
+        "lastSalePrice": 0,
+        "supply": 1
+      },
+      "Whale Hat": {
+        "collection": "wearables",
+        "floor": 0,
+        "lastSalePrice": 55,
+        "supply": 25
+      },
+      "Farmer Hat": {
+        "collection": "wearables",
+        "floor": 0,
+        "lastSalePrice": 0,
+        "supply": 0
+      },
+      "Maiden Skirt": {
+        "collection": "wearables",
+        "floor": 0,
+        "lastSalePrice": 0,
+        "supply": 0
+      },
+      "Artist Scarf": {
+        "collection": "wearables",
+        "floor": 0,
+        "lastSalePrice": 0,
+        "supply": 20
+      },
+      "Hammer": {
+        "collection": "wearables",
+        "floor": 0,
+        "lastSalePrice": 0,
+        "supply": 0
+      },
+      "Beach Sarong": {
+        "collection": "wearables",
+        "floor": 0,
+        "lastSalePrice": 0,
+        "supply": 5
+      },
+      "Tropical Sarong": {
+        "collection": "wearables",
+        "floor": 0,
+        "lastSalePrice": 0,
+        "supply": 5
+      },
+      "Sequence Hat": {
+        "collection": "wearables",
+        "floor": 0,
+        "lastSalePrice": 0,
+        "supply": 505
+      },
+      "Sequence Shirt": {
+        "collection": "wearables",
+        "floor": 0,
+        "lastSalePrice": 0,
+        "supply": 505
+      },
+      "Grave Diggers Shovel": {
+        "collection": "wearables",
+        "floor": 0,
+        "lastSalePrice": 0,
+        "supply": 0
+      },
+      "Striped Yellow Shirt": {
+        "collection": "wearables",
+        "floor": 0,
+        "lastSalePrice": 0,
+        "supply": 0
+      },
+      "White Turtle Neck": {
+        "collection": "wearables",
+        "floor": 0,
+        "lastSalePrice": 0,
+        "supply": 0
+      },
+      "Infernal Rod": {
+        "collection": "wearables",
+        "floor": 0,
+        "lastSalePrice": 0,
+        "supply": 0
+      },
+      "Flip Flops": {
+        "collection": "wearables",
+        "floor": 0,
+        "lastSalePrice": 0,
+        "supply": 0
+      },
+      "Tackle Box": {
+        "collection": "wearables",
+        "floor": 0,
+        "lastSalePrice": 0,
+        "supply": 0
+      },
+      "Bee Smoker": {
+        "collection": "wearables",
+        "floor": 0,
+        "lastSalePrice": 0,
+        "supply": 0
+      },
+      "Cowboy Boots": {
+        "collection": "wearables",
+        "floor": 0,
+        "lastSalePrice": 0,
+        "supply": 0
+      }
+    }
   }
 ]
